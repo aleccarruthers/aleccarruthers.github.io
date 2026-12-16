@@ -8,9 +8,13 @@ conda activate research
 python test_scenic.py
 python scenic.py runs/repeat --steps 3000 --eval-seed 80001
 python plot.py runs/repeat
+python scenic.py runs/longer --steps 10000 --eval-seed 80001
+python followup.py runs/repeat runs/longer
 ```
 
-Open runs/repeat/index.html. Use a fresh directory for each run. A missing
+Open runs/repeat/index.html. The last two commands reproduce the longer run
+and write the paired plots and per-seed data to public/images/scenic.
+Use a fresh directory for each run. A missing
 complete marker means the run ended early. Each run keeps its Python sources,
 configuration, Git revision, reference checks, metrics, weights, training errors
 and sampled states. Plotting reads the saved run. The default 10,000-update

@@ -1,0 +1,722 @@
+[
+  {
+    "route": "base",
+    "seed": 0,
+    "calls": 1,
+    "updates": 3000,
+    "rmse": 0.6702550619283919,
+    "horizontal": 0.43714477640185445,
+    "vertical": 0.5080809901041419
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "calls": 2,
+    "updates": 3000,
+    "rmse": 0.6766980573572032,
+    "horizontal": 0.41859466846644483,
+    "vertical": 0.5316942395423143
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "calls": 4,
+    "updates": 3000,
+    "rmse": 0.669821275094347,
+    "horizontal": 0.44511427415818644,
+    "vertical": 0.5005335388459475
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "calls": 8,
+    "updates": 3000,
+    "rmse": 0.681038714221863,
+    "horizontal": 0.47024630439546056,
+    "vertical": 0.49262779405082313
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "calls": 1,
+    "updates": 3000,
+    "rmse": 0.6288324210217034,
+    "horizontal": 0.46408207739972673,
+    "vertical": 0.4243324630102804
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "calls": 2,
+    "updates": 3000,
+    "rmse": 0.6402031783255179,
+    "horizontal": 0.4488622831944374,
+    "vertical": 0.4564896058658636
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "calls": 4,
+    "updates": 3000,
+    "rmse": 0.6483397923556059,
+    "horizontal": 0.45689599454891416,
+    "vertical": 0.45998971349027884
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "calls": 8,
+    "updates": 3000,
+    "rmse": 0.6510891537235267,
+    "horizontal": 0.46421324462771707,
+    "vertical": 0.45653384278564213
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "calls": 1,
+    "updates": 3000,
+    "rmse": 0.6400292272484672,
+    "horizontal": 0.4511882721441084,
+    "vertical": 0.45394554168081014
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "calls": 2,
+    "updates": 3000,
+    "rmse": 0.5975409533503748,
+    "horizontal": 0.4151007334581087,
+    "vertical": 0.42982155833952185
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "calls": 4,
+    "updates": 3000,
+    "rmse": 0.5739190641741676,
+    "horizontal": 0.4005011814425947,
+    "vertical": 0.41107407591045936
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "calls": 8,
+    "updates": 3000,
+    "rmse": 0.5545734204840296,
+    "horizontal": 0.3871129756636605,
+    "vertical": 0.39710857807428745
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "calls": 1,
+    "updates": 3000,
+    "rmse": 0.6552496757817522,
+    "horizontal": 0.47995064192544445,
+    "vertical": 0.44609362125841384
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "calls": 2,
+    "updates": 3000,
+    "rmse": 0.5872272612577466,
+    "horizontal": 0.3886098659415988,
+    "vertical": 0.4402479170389411
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "calls": 4,
+    "updates": 3000,
+    "rmse": 0.5700645641364287,
+    "horizontal": 0.37859445881194753,
+    "vertical": 0.4261922606535048
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "calls": 8,
+    "updates": 3000,
+    "rmse": 0.5617538483629666,
+    "horizontal": 0.3771385397157935,
+    "vertical": 0.4163338900589786
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "calls": 1,
+    "updates": 3000,
+    "rmse": 0.6740821148254241,
+    "horizontal": 0.4576903381820799,
+    "vertical": 0.49488003784987095
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "calls": 2,
+    "updates": 3000,
+    "rmse": 0.6457194554510935,
+    "horizontal": 0.4181158949440918,
+    "vertical": 0.4920698258816101
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "calls": 4,
+    "updates": 3000,
+    "rmse": 0.6155215529694308,
+    "horizontal": 0.40842994651975706,
+    "vertical": 0.4604907827044622
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "calls": 8,
+    "updates": 3000,
+    "rmse": 0.614215048269143,
+    "horizontal": 0.4130452820851259,
+    "vertical": 0.45459181742249216
+  },
+  {
+    "route": "detour",
+    "seed": 0,
+    "calls": 1,
+    "updates": 3000,
+    "rmse": 1.7471299986729083,
+    "horizontal": 1.3754271076227669,
+    "vertical": 1.077340941336245
+  },
+  {
+    "route": "detour",
+    "seed": 0,
+    "calls": 2,
+    "updates": 3000,
+    "rmse": 0.9955974480299822,
+    "horizontal": 0.7091432553732421,
+    "vertical": 0.6988062119661316
+  },
+  {
+    "route": "detour",
+    "seed": 0,
+    "calls": 4,
+    "updates": 3000,
+    "rmse": 0.9280118302705497,
+    "horizontal": 0.5769697739316598,
+    "vertical": 0.7268506291469692
+  },
+  {
+    "route": "detour",
+    "seed": 0,
+    "calls": 8,
+    "updates": 3000,
+    "rmse": 0.9470202577778576,
+    "horizontal": 0.6091255914159331,
+    "vertical": 0.7251299073433872
+  },
+  {
+    "route": "detour",
+    "seed": 1,
+    "calls": 1,
+    "updates": 3000,
+    "rmse": 2.0429556297503866,
+    "horizontal": 1.7115196559720367,
+    "vertical": 1.115512515550659
+  },
+  {
+    "route": "detour",
+    "seed": 1,
+    "calls": 2,
+    "updates": 3000,
+    "rmse": 1.156499264022629,
+    "horizontal": 0.944021192361036,
+    "vertical": 0.6680677630735751
+  },
+  {
+    "route": "detour",
+    "seed": 1,
+    "calls": 4,
+    "updates": 3000,
+    "rmse": 0.9341367334384857,
+    "horizontal": 0.502362515217091,
+    "vertical": 0.7875552933374791
+  },
+  {
+    "route": "detour",
+    "seed": 1,
+    "calls": 8,
+    "updates": 3000,
+    "rmse": 0.9741387588300433,
+    "horizontal": 0.5555931270219867,
+    "vertical": 0.8001641073310323
+  },
+  {
+    "route": "detour",
+    "seed": 2,
+    "calls": 1,
+    "updates": 3000,
+    "rmse": 1.6228502164919214,
+    "horizontal": 1.4004752231343747,
+    "vertical": 0.8199463241911628
+  },
+  {
+    "route": "detour",
+    "seed": 2,
+    "calls": 2,
+    "updates": 3000,
+    "rmse": 1.1387848936505351,
+    "horizontal": 0.8237127688717927,
+    "vertical": 0.7863385456686106
+  },
+  {
+    "route": "detour",
+    "seed": 2,
+    "calls": 4,
+    "updates": 3000,
+    "rmse": 1.067513588404874,
+    "horizontal": 0.7313183354399158,
+    "vertical": 0.7776623648335067
+  },
+  {
+    "route": "detour",
+    "seed": 2,
+    "calls": 8,
+    "updates": 3000,
+    "rmse": 1.1536848784305813,
+    "horizontal": 0.8554937287165235,
+    "vertical": 0.7740279574059872
+  },
+  {
+    "route": "detour",
+    "seed": 3,
+    "calls": 1,
+    "updates": 3000,
+    "rmse": 2.20778913218484,
+    "horizontal": 1.9693288390980903,
+    "vertical": 0.99803646010056
+  },
+  {
+    "route": "detour",
+    "seed": 3,
+    "calls": 2,
+    "updates": 3000,
+    "rmse": 1.2341846306249755,
+    "horizontal": 0.8607065230377214,
+    "vertical": 0.8845315051886075
+  },
+  {
+    "route": "detour",
+    "seed": 3,
+    "calls": 4,
+    "updates": 3000,
+    "rmse": 1.0438148637178066,
+    "horizontal": 0.6255497448838322,
+    "vertical": 0.8356057601488849
+  },
+  {
+    "route": "detour",
+    "seed": 3,
+    "calls": 8,
+    "updates": 3000,
+    "rmse": 1.1535773402807579,
+    "horizontal": 0.8138107223987755,
+    "vertical": 0.8175896208477763
+  },
+  {
+    "route": "detour",
+    "seed": 4,
+    "calls": 1,
+    "updates": 3000,
+    "rmse": 1.8063659547440263,
+    "horizontal": 1.4070657865116531,
+    "vertical": 1.1327505616359856
+  },
+  {
+    "route": "detour",
+    "seed": 4,
+    "calls": 2,
+    "updates": 3000,
+    "rmse": 1.1662378053350935,
+    "horizontal": 0.9250393419937973,
+    "vertical": 0.7102202717161049
+  },
+  {
+    "route": "detour",
+    "seed": 4,
+    "calls": 4,
+    "updates": 3000,
+    "rmse": 0.9856610080346551,
+    "horizontal": 0.544176526418376,
+    "vertical": 0.8218269470242036
+  },
+  {
+    "route": "detour",
+    "seed": 4,
+    "calls": 8,
+    "updates": 3000,
+    "rmse": 1.0817838012774277,
+    "horizontal": 0.6932436873217943,
+    "vertical": 0.8304633542154183
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "calls": 1,
+    "updates": 10000,
+    "rmse": 0.7010749197728237,
+    "horizontal": 0.5269993994235834,
+    "vertical": 0.4623609803407437
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "calls": 2,
+    "updates": 10000,
+    "rmse": 0.6374769715775472,
+    "horizontal": 0.4413307313841923,
+    "vertical": 0.4600044291390843
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "calls": 4,
+    "updates": 10000,
+    "rmse": 0.6167509289929043,
+    "horizontal": 0.43813984840317804,
+    "vertical": 0.43406817627516825
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "calls": 8,
+    "updates": 10000,
+    "rmse": 0.6062745346223827,
+    "horizontal": 0.43817601132002243,
+    "vertical": 0.419011449050336
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "calls": 1,
+    "updates": 10000,
+    "rmse": 0.6523667345791293,
+    "horizontal": 0.5015111880829104,
+    "vertical": 0.4172156332319103
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "calls": 2,
+    "updates": 10000,
+    "rmse": 0.6318132148375254,
+    "horizontal": 0.46327899963220043,
+    "vertical": 0.42960505926154624
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "calls": 4,
+    "updates": 10000,
+    "rmse": 0.620591896493707,
+    "horizontal": 0.4561069448805792,
+    "vertical": 0.42083340744926656
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "calls": 8,
+    "updates": 10000,
+    "rmse": 0.6176288296630578,
+    "horizontal": 0.45067079351646516,
+    "vertical": 0.4223283167184009
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "calls": 1,
+    "updates": 10000,
+    "rmse": 0.6679148712672626,
+    "horizontal": 0.5257130526241935,
+    "vertical": 0.41199036585885795
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "calls": 2,
+    "updates": 10000,
+    "rmse": 0.6418808102372735,
+    "horizontal": 0.4610444862495895,
+    "vertical": 0.4465970849095534
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "calls": 4,
+    "updates": 10000,
+    "rmse": 0.6154740867941044,
+    "horizontal": 0.4352266405577282,
+    "vertical": 0.43518515928725193
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "calls": 8,
+    "updates": 10000,
+    "rmse": 0.5997798678131301,
+    "horizontal": 0.4287139088985905,
+    "vertical": 0.41945235027452976
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "calls": 1,
+    "updates": 10000,
+    "rmse": 0.7268848124841294,
+    "horizontal": 0.5265729348402375,
+    "vertical": 0.5010813056918277
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "calls": 2,
+    "updates": 10000,
+    "rmse": 0.69181311817589,
+    "horizontal": 0.47694518650335227,
+    "vertical": 0.501127408501601
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "calls": 4,
+    "updates": 10000,
+    "rmse": 0.6443130757603005,
+    "horizontal": 0.4441162883351582,
+    "vertical": 0.4667976671225996
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "calls": 8,
+    "updates": 10000,
+    "rmse": 0.6282922157244187,
+    "horizontal": 0.43440059194773367,
+    "vertical": 0.453924260263051
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "calls": 1,
+    "updates": 10000,
+    "rmse": 0.6106633637634227,
+    "horizontal": 0.4377016890307051,
+    "vertical": 0.42582505241299057
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "calls": 2,
+    "updates": 10000,
+    "rmse": 0.6082233914742422,
+    "horizontal": 0.40185285393809433,
+    "vertical": 0.4565632242288442
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "calls": 4,
+    "updates": 10000,
+    "rmse": 0.6076013139816446,
+    "horizontal": 0.4044571171181041,
+    "vertical": 0.4534245220152228
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "calls": 8,
+    "updates": 10000,
+    "rmse": 0.599850572023033,
+    "horizontal": 0.40328768084402994,
+    "vertical": 0.44404927118035437
+  },
+  {
+    "route": "detour",
+    "seed": 0,
+    "calls": 1,
+    "updates": 10000,
+    "rmse": 0.957971515745961,
+    "horizontal": 0.6623272656885094,
+    "vertical": 0.6921213897187376
+  },
+  {
+    "route": "detour",
+    "seed": 0,
+    "calls": 2,
+    "updates": 10000,
+    "rmse": 1.4283094262651765,
+    "horizontal": 0.9975621092433873,
+    "vertical": 1.022221920797946
+  },
+  {
+    "route": "detour",
+    "seed": 0,
+    "calls": 4,
+    "updates": 10000,
+    "rmse": 1.250217644795815,
+    "horizontal": 0.8199942793961797,
+    "vertical": 0.9437444257405364
+  },
+  {
+    "route": "detour",
+    "seed": 0,
+    "calls": 8,
+    "updates": 10000,
+    "rmse": 1.3950894817649035,
+    "horizontal": 1.0230102741858766,
+    "vertical": 0.9485381600342732
+  },
+  {
+    "route": "detour",
+    "seed": 1,
+    "calls": 1,
+    "updates": 10000,
+    "rmse": 1.500437836674935,
+    "horizontal": 1.2085557585291107,
+    "vertical": 0.8892168915691402
+  },
+  {
+    "route": "detour",
+    "seed": 1,
+    "calls": 2,
+    "updates": 10000,
+    "rmse": 1.255086386267968,
+    "horizontal": 0.7201970546713545,
+    "vertical": 1.0278900911273992
+  },
+  {
+    "route": "detour",
+    "seed": 1,
+    "calls": 4,
+    "updates": 10000,
+    "rmse": 1.5578965834213334,
+    "horizontal": 1.182543434451457,
+    "vertical": 1.0142153569492114
+  },
+  {
+    "route": "detour",
+    "seed": 1,
+    "calls": 8,
+    "updates": 10000,
+    "rmse": 1.6057063152784234,
+    "horizontal": 1.2429557602806989,
+    "vertical": 1.0165400872125219
+  },
+  {
+    "route": "detour",
+    "seed": 2,
+    "calls": 1,
+    "updates": 10000,
+    "rmse": 0.8482961297544641,
+    "horizontal": 0.5455306488615498,
+    "vertical": 0.6496172988068428
+  },
+  {
+    "route": "detour",
+    "seed": 2,
+    "calls": 2,
+    "updates": 10000,
+    "rmse": 1.1515770959918785,
+    "horizontal": 0.6487499504437859,
+    "vertical": 0.9514480068885918
+  },
+  {
+    "route": "detour",
+    "seed": 2,
+    "calls": 4,
+    "updates": 10000,
+    "rmse": 1.2349513101356637,
+    "horizontal": 0.8380393117016113,
+    "vertical": 0.9070803991094075
+  },
+  {
+    "route": "detour",
+    "seed": 2,
+    "calls": 8,
+    "updates": 10000,
+    "rmse": 1.3717290038084273,
+    "horizontal": 1.027993058113112,
+    "vertical": 0.9082239439480287
+  },
+  {
+    "route": "detour",
+    "seed": 3,
+    "calls": 1,
+    "updates": 10000,
+    "rmse": 1.2498986992090824,
+    "horizontal": 0.9793777372122326,
+    "vertical": 0.7765732458291382
+  },
+  {
+    "route": "detour",
+    "seed": 3,
+    "calls": 2,
+    "updates": 10000,
+    "rmse": 1.6494781869390611,
+    "horizontal": 1.2431153511508681,
+    "vertical": 1.0841782662094026
+  },
+  {
+    "route": "detour",
+    "seed": 3,
+    "calls": 4,
+    "updates": 10000,
+    "rmse": 1.3629568856750656,
+    "horizontal": 0.9458212974462308,
+    "vertical": 0.9813631058411573
+  },
+  {
+    "route": "detour",
+    "seed": 3,
+    "calls": 8,
+    "updates": 10000,
+    "rmse": 1.487356075265278,
+    "horizontal": 1.1106439664766143,
+    "vertical": 0.989291703370459
+  },
+  {
+    "route": "detour",
+    "seed": 4,
+    "calls": 1,
+    "updates": 10000,
+    "rmse": 1.3553176068893054,
+    "horizontal": 0.9556804785545349,
+    "vertical": 0.9610206233239371
+  },
+  {
+    "route": "detour",
+    "seed": 4,
+    "calls": 2,
+    "updates": 10000,
+    "rmse": 1.2095532439440144,
+    "horizontal": 0.5961554570348617,
+    "vertical": 1.0524341884331978
+  },
+  {
+    "route": "detour",
+    "seed": 4,
+    "calls": 4,
+    "updates": 10000,
+    "rmse": 1.4917107277131212,
+    "horizontal": 1.0986149140551,
+    "vertical": 1.0090818429592887
+  },
+  {
+    "route": "detour",
+    "seed": 4,
+    "calls": 8,
+    "updates": 10000,
+    "rmse": 1.6005188632746687,
+    "horizontal": 1.2391490684684565,
+    "vertical": 1.0130006010915265
+  }
+]
