@@ -1,0 +1,49 @@
+# Does a detour change where MeanFlow lands?
+
+Run from this directory in the existing research environment (Python 3.12,
+PyTorch 2.15.0 for training and forward derivatives, Matplotlib 3.11.2 for plots).
+
+```sh
+conda activate research
+python test_scenic.py
+python scenic.py runs/repeat --steps 3000 --eval-seed 80001
+python plot.py runs/repeat
+```
+
+Open runs/repeat/index.html. Use a fresh directory for each run. A missing
+complete marker means the run ended early. Each run keeps its Python sources,
+configuration, Git revision, reference checks, metrics, weights, training errors
+and sampled states. Plotting reads the saved run. The default 10,000-update
+configuration uses separate evaluation noise. Use the pilot for development.
+
+## Design
+
+The source is standard Gaussian noise. The data are six isotropic Gaussian
+islands. With data at t=0 and noise at t=1, shift the linear interpolant
+horizontally by A sin²(πt), with A equal to 0 or 1.5. Add its derivative to
+the conditional velocity. Translating every trajectory back recovers the
+base field, so the exact endpoint for each noise draw is identical.
+
+For each training seed, all conditions share initialization, fresh synthetic
+pairs, time draws, batch size, Adam settings and update count. Score the final
+checkpoint without selection. The FM baseline sees (x,t,t). MeanFlow sees
+(x,r,t), with r=t on 75% of examples in expectation. Both use the larger
+of two logit-normal draws as t. MeanFlow uses detached adaptive weighting
+and a stopped total derivative. This is a small CPU adaptation of
+[MeanFlow](https://arxiv.org/abs/2505.13447). Training costs differ.
+Compare routes within each objective. Elapsed training seconds repeat
+across evaluation budgets for the same model.
+
+## Reading the output
+
+Endpoint RMSE is the square root of mean squared Euclidean distance to
+the paired float64 RK4 reference. Check convergence and route agreement
+in reference.json. Oracle curves apply the same coarse solvers to the
+analytic field. Composition RMSE compares one jump with two half jumps.
+Rare mass is the fraction within three standard deviations of the last
+island center. Compare it against the same region in the reference.
+
+A rise in one-call error indicates sensitivity to the training route even
+when the true full jump is fixed. A rise confined to two calls suggests
+testing intermediate predictions. The shift changes input locations and
+velocity scales together, so this experiment cannot isolate curvature.

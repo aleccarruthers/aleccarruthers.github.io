@@ -42,6 +42,7 @@ src/
   content/         blog posts and structured data (projects, publications, etc.)
   styles/          global.css (design tokens + base) and any page-level CSS
 public/            approved public assets only (favicon, optimized images)
+experiments/       offline research code and figures for blog posts
 .github/workflows/ deploy.yml
 AGENTS.md
 ```
