@@ -3,7 +3,7 @@ from unittest.mock import Mock
 
 import torch
 
-from scenic import CENTERS, WEIGHTS, field, reference, sample, shift
+from scenic import CENTERS, DIRECTIONS, WEIGHTS, field, reference, sample, shift
 
 
 class TransportTests(unittest.TestCase):
@@ -26,6 +26,28 @@ class TransportTests(unittest.TestCase):
                                    field(self.z, t, 0.)+speed)
         torch.testing.assert_close(reference(self.z, 128), reference(self.z, 128, 1.5),
                                    atol=1e-5, rtol=0)
+
+    def test_detour_derivatives_and_travel(self):
+        t = torch.linspace(0, 1, 101, dtype=torch.float64)[:, None]
+        for route in [*DIRECTIONS, "zigzag"]:
+            with self.subTest(route=route):
+                offset, velocity = shift(t, 1.5, route)
+                _, derivative = torch.func.jvp(
+                    lambda time: shift(time, 1.5, route)[0], (t,), (torch.ones_like(t),))
+                torch.testing.assert_close(velocity, derivative)
+                for values in (offset, velocity):
+                    torch.testing.assert_close(values[[0, -1]], torch.zeros_like(values[[0, -1]]))
+                distance = offset.diff(dim=0).norm(dim=1).sum().item()
+                self.assertAlmostEqual(distance, 0 if route == "base" else 3)
+
+    def test_mirrored_and_alternating_offsets(self):
+        t = self.z.new_tensor([[.75], [.5], [.25]])
+        right, _ = shift(t, 1.5)
+        torch.testing.assert_close(shift(t, 1.5, "left")[0], -right)
+        torch.testing.assert_close(shift(t, 1.5, "up")[0], right.flip(1))
+        torch.testing.assert_close(shift(t, 1.5, "down")[0], -right.flip(1))
+        torch.testing.assert_close(shift(t, 1.5, "zigzag")[0],
+                                   self.z.new_tensor([[.75, 0], [0, 0], [-.75, 0]]))
 
     def test_calls_and_time_direction(self):
         for method in ['Euler', 'midpoint', 'MeanFlow']:

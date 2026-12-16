@@ -18,14 +18,25 @@ SIGMA = .19
 BUDGETS = (1, 2, 4, 8)
 
 
-def shift(t, amplitude):
-    axis = t.new_tensor([amplitude, 0.])
+DIRECTIONS = {"base": (0, 0), "right": (1, 0), "left": (-1, 0),
+              "up": (0, 1), "down": (0, -1)}
+
+
+def shift(t, amplitude, route="right"):
+    """Offset and its time derivative. Sampling runs from t=1 to t=0."""
+    if route == "zigzag":
+        # Two opposite half-size excursions preserve total travel and peak speed.
+        axis = t.new_tensor([amplitude / 2, 0.])
+        sign = torch.sign(t - .5)
+        return (sign * torch.sin(2 * math.pi * t)**2 * axis,
+                sign * 2 * math.pi * torch.sin(4 * math.pi * t) * axis)
+    axis = t.new_tensor(DIRECTIONS[route]) * amplitude
     return torch.sin(math.pi*t)**2 * axis, math.pi*torch.sin(2*math.pi*t) * axis
 
 
-def field(x, t, amplitude):
+def field(x, t, amplitude, route="right"):
     """Conditional mean of noise - data given the intermediate position."""
-    offset, speed = shift(t, amplitude)
+    offset, speed = shift(t, amplitude, route)
     centers = CENTERS.to(x)
     residual = (x - offset)[:, None, :] - (1-t)*centers
     variance = t**2 + (1-t)**2 * SIGMA**2
@@ -35,17 +46,17 @@ def field(x, t, amplitude):
     return speed + (logits.softmax(-1)[..., None] * velocity).sum(1)
 
 
-def reference(z, steps, amplitude=0., history=None):
+def reference(z, steps, amplitude=0., history=None, route="right"):
     x = z.double()
     if history is not None:
         history.append(x)
     h = -1/steps
     for i in range(steps):
         t = x.new_tensor(1-i/steps)
-        k1 = field(x, t, amplitude)
-        k2 = field(x+h*k1/2, t+h/2, amplitude)
-        k3 = field(x+h*k2/2, t+h/2, amplitude)
-        k4 = field(x+h*k3, t+h, amplitude)
+        k1 = field(x, t, amplitude, route)
+        k2 = field(x+h*k1/2, t+h/2, amplitude, route)
+        k3 = field(x+h*k2/2, t+h/2, amplitude, route)
+        k4 = field(x+h*k3, t+h, amplitude, route)
         x = x + h*(k1+2*k2+2*k3+k4)/6
         if history is not None:
             history.append(x)
@@ -56,7 +67,7 @@ def rmse(x, y):
     return (x-y).square().sum(1).mean().sqrt().item()
 
 
-def train(args, seed, amplitude, meanflow):
+def train(args, seed, amplitude, meanflow, route="right", checkpoint=None):
     torch.manual_seed(seed)
     net = nn.Sequential(nn.Linear(4, 64), nn.SiLU(), nn.Linear(64, 64),
                         nn.SiLU(), nn.Linear(64, 64), nn.SiLU(), nn.Linear(64, 2))
@@ -71,7 +82,7 @@ def train(args, seed, amplitude, meanflow):
         # Match the distribution of t and the entire RNG stream between objectives.
         diagonal = torch.rand_like(t) < .75
         r = torch.where(diagonal, t, r) if meanflow else t
-        offset, speed = shift(t, amplitude)
+        offset, speed = shift(t, amplitude, route)
         x = (1-t)*data + t*noise + offset
         velocity = noise-data+speed
         inputs = torch.cat([x, r, t], 1)
@@ -90,6 +101,8 @@ def train(args, seed, amplitude, meanflow):
         if not torch.isfinite(loss):
             raise RuntimeError(f'Nonfinite loss at update {step+1}')
         history.append(error.detach().mean().item())
+        if checkpoint is not None:
+            checkpoint(step + 1, net)
     return net.eval(), history, time.perf_counter()-start
 
 

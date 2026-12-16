@@ -1,0 +1,2222 @@
+[
+  {
+    "route": "base",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.6702550619283919,
+    "rare_mass": 0.00390625
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.6766980573572032,
+    "rare_mass": 0.00341796875,
+    "composition_rmse": 0.4410925805568695
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.669821275094347,
+    "rare_mass": 0.003173828125
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.681038714221863,
+    "rare_mass": 0.002197265625
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.7010749197728237,
+    "rare_mass": 0.00048828125
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.6374769715775472,
+    "rare_mass": 0.018798828125,
+    "composition_rmse": 0.4895131289958954
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.6167509289929043,
+    "rare_mass": 0.0185546875
+  },
+  {
+    "route": "base",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.6062745346223827,
+    "rare_mass": 0.01806640625
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.6288324210217034,
+    "rare_mass": 0.00244140625
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.6402031783255179,
+    "rare_mass": 0.003662109375,
+    "composition_rmse": 0.43492209911346436
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.6483397923556059,
+    "rare_mass": 0.00341796875
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.6510891537235267,
+    "rare_mass": 0.0029296875
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.6523667345791293,
+    "rare_mass": 0.00244140625
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.6318132148375254,
+    "rare_mass": 0.01513671875,
+    "composition_rmse": 0.43455344438552856
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.620591896493707,
+    "rare_mass": 0.015869140625
+  },
+  {
+    "route": "base",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.6176288296630578,
+    "rare_mass": 0.015869140625
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.6400292272484672,
+    "rare_mass": 0.01171875
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.5975409533503748,
+    "rare_mass": 0.011962890625,
+    "composition_rmse": 0.4431968331336975
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.5739190641741676,
+    "rare_mass": 0.011474609375
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.5545734204840296,
+    "rare_mass": 0.01025390625
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.6679148712672626,
+    "rare_mass": 0.000244140625
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.6418808102372735,
+    "rare_mass": 0.017822265625,
+    "composition_rmse": 0.4517659842967987
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.6154740867941044,
+    "rare_mass": 0.019775390625
+  },
+  {
+    "route": "base",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.5997798678131301,
+    "rare_mass": 0.019775390625
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.6552496757817522,
+    "rare_mass": 0.009521484375
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.5872272612577466,
+    "rare_mass": 0.018798828125,
+    "composition_rmse": 0.45805761218070984
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.5700645641364287,
+    "rare_mass": 0.01806640625
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.5617538483629666,
+    "rare_mass": 0.017578125
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.7268848124841294,
+    "rare_mass": 0.012939453125
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.69181311817589,
+    "rare_mass": 0.01806640625,
+    "composition_rmse": 0.47545942664146423
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.6443130757603005,
+    "rare_mass": 0.013671875
+  },
+  {
+    "route": "base",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.6282922157244187,
+    "rare_mass": 0.00732421875
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.6740821148254241,
+    "rare_mass": 0.000244140625
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.6457194554510935,
+    "rare_mass": 0.0,
+    "composition_rmse": 0.40687400102615356
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.6155215529694308,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.614215048269143,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.6106633637634227,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.6082233914742422,
+    "rare_mass": 0.016845703125,
+    "composition_rmse": 0.39251047372817993
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.6076013139816446,
+    "rare_mass": 0.015625
+  },
+  {
+    "route": "base",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.599850572023033,
+    "rare_mass": 0.01416015625
+  },
+  {
+    "route": "right",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.7471299986729083,
+    "rare_mass": 0.02490234375
+  },
+  {
+    "route": "right",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.9955974480299822,
+    "rare_mass": 0.0322265625,
+    "composition_rmse": 1.4044663906097412
+  },
+  {
+    "route": "right",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.9280118302705497,
+    "rare_mass": 0.002197265625
+  },
+  {
+    "route": "right",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.9470202577778576,
+    "rare_mass": 0.001220703125
+  },
+  {
+    "route": "right",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.957971515745961,
+    "rare_mass": 0.007568359375
+  },
+  {
+    "route": "right",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.4283094262651765,
+    "rare_mass": 0.02880859375,
+    "composition_rmse": 1.2180699110031128
+  },
+  {
+    "route": "right",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.250217644795815,
+    "rare_mass": 0.00341796875
+  },
+  {
+    "route": "right",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.3950894817649035,
+    "rare_mass": 0.00341796875
+  },
+  {
+    "route": "right",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.0429556297503866,
+    "rare_mass": 0.019775390625
+  },
+  {
+    "route": "right",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.156499264022629,
+    "rare_mass": 0.01025390625,
+    "composition_rmse": 1.8139570951461792
+  },
+  {
+    "route": "right",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.9341367334384857,
+    "rare_mass": 0.021484375
+  },
+  {
+    "route": "right",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.9741387588300433,
+    "rare_mass": 0.009765625
+  },
+  {
+    "route": "right",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.500437836674935,
+    "rare_mass": 0.01123046875
+  },
+  {
+    "route": "right",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.255086386267968,
+    "rare_mass": 0.01318359375,
+    "composition_rmse": 1.3321254253387451
+  },
+  {
+    "route": "right",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.5578965834213334,
+    "rare_mass": 0.007568359375
+  },
+  {
+    "route": "right",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.6057063152784234,
+    "rare_mass": 0.004150390625
+  },
+  {
+    "route": "right",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.6228502164919214,
+    "rare_mass": 0.001953125
+  },
+  {
+    "route": "right",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.1387848936505351,
+    "rare_mass": 0.031494140625,
+    "composition_rmse": 1.4409618377685547
+  },
+  {
+    "route": "right",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.067513588404874,
+    "rare_mass": 0.00341796875
+  },
+  {
+    "route": "right",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.1536848784305813,
+    "rare_mass": 0.00146484375
+  },
+  {
+    "route": "right",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.8482961297544641,
+    "rare_mass": 0.00048828125
+  },
+  {
+    "route": "right",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.1515770959918785,
+    "rare_mass": 0.013671875,
+    "composition_rmse": 0.8393974900245667
+  },
+  {
+    "route": "right",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.2349513101356637,
+    "rare_mass": 0.006103515625
+  },
+  {
+    "route": "right",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.3717290038084273,
+    "rare_mass": 0.0048828125
+  },
+  {
+    "route": "right",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.20778913218484,
+    "rare_mass": 0.033935546875
+  },
+  {
+    "route": "right",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.2341846306249755,
+    "rare_mass": 0.026123046875,
+    "composition_rmse": 1.760076880455017
+  },
+  {
+    "route": "right",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.0438148637178066,
+    "rare_mass": 0.0009765625
+  },
+  {
+    "route": "right",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.1535773402807579,
+    "rare_mass": 0.000732421875
+  },
+  {
+    "route": "right",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.2498986992090824,
+    "rare_mass": 0.03271484375
+  },
+  {
+    "route": "right",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.6494781869390611,
+    "rare_mass": 0.007080078125,
+    "composition_rmse": 1.373753547668457
+  },
+  {
+    "route": "right",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.3629568856750656,
+    "rare_mass": 0.002197265625
+  },
+  {
+    "route": "right",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.487356075265278,
+    "rare_mass": 0.00146484375
+  },
+  {
+    "route": "right",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.8063659547440263,
+    "rare_mass": 0.01904296875
+  },
+  {
+    "route": "right",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.1662378053350935,
+    "rare_mass": 0.029052734375,
+    "composition_rmse": 1.216449499130249
+  },
+  {
+    "route": "right",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.9856610080346551,
+    "rare_mass": 0.001220703125
+  },
+  {
+    "route": "right",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.0817838012774277,
+    "rare_mass": 0.00048828125
+  },
+  {
+    "route": "right",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.3553176068893054,
+    "rare_mass": 0.008544921875
+  },
+  {
+    "route": "right",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.2095532439440144,
+    "rare_mass": 0.02294921875,
+    "composition_rmse": 1.2523084878921509
+  },
+  {
+    "route": "right",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.4917107277131212,
+    "rare_mass": 0.0048828125
+  },
+  {
+    "route": "right",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.6005188632746687,
+    "rare_mass": 0.006591796875
+  },
+  {
+    "route": "left",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.5262455274721347,
+    "rare_mass": 0.006591796875
+  },
+  {
+    "route": "left",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.136391075836772,
+    "rare_mass": 0.000732421875,
+    "composition_rmse": 1.9302268028259277
+  },
+  {
+    "route": "left",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.7813632231217155,
+    "rare_mass": 0.00048828125
+  },
+  {
+    "route": "left",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.7903714634902413,
+    "rare_mass": 0.00048828125
+  },
+  {
+    "route": "left",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.1886464651318716,
+    "rare_mass": 0.025390625
+  },
+  {
+    "route": "left",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.1311532487811882,
+    "rare_mass": 0.00244140625,
+    "composition_rmse": 1.1090565919876099
+  },
+  {
+    "route": "left",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.1355176300722627,
+    "rare_mass": 0.0029296875
+  },
+  {
+    "route": "left",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.156034383862155,
+    "rare_mass": 0.002685546875
+  },
+  {
+    "route": "left",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.3805965572708134,
+    "rare_mass": 0.005615234375
+  },
+  {
+    "route": "left",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.4062537462332352,
+    "rare_mass": 0.00048828125,
+    "composition_rmse": 1.6799635887145996
+  },
+  {
+    "route": "left",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.8591449162579586,
+    "rare_mass": 0.0009765625
+  },
+  {
+    "route": "left",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.746382986724887,
+    "rare_mass": 0.000732421875
+  },
+  {
+    "route": "left",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.173164652474909,
+    "rare_mass": 0.09033203125
+  },
+  {
+    "route": "left",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.1769554830436681,
+    "rare_mass": 0.00048828125,
+    "composition_rmse": 1.9353456497192383
+  },
+  {
+    "route": "left",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.1873985818158284,
+    "rare_mass": 0.00390625
+  },
+  {
+    "route": "left",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.2027685472640508,
+    "rare_mass": 0.004150390625
+  },
+  {
+    "route": "left",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.5311663756141427,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "left",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.1746436973691263,
+    "rare_mass": 0.000244140625,
+    "composition_rmse": 2.044142723083496
+  },
+  {
+    "route": "left",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.7795601396460543,
+    "rare_mass": 0.00048828125
+  },
+  {
+    "route": "left",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.8125455481135747,
+    "rare_mass": 0.00048828125
+  },
+  {
+    "route": "left",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.2656449643786727,
+    "rare_mass": 0.020751953125
+  },
+  {
+    "route": "left",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.2263893081466832,
+    "rare_mass": 0.001220703125,
+    "composition_rmse": 1.101822018623352
+  },
+  {
+    "route": "left",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.1611643578545405,
+    "rare_mass": 0.008544921875
+  },
+  {
+    "route": "left",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.1185992925509407,
+    "rare_mass": 0.014892578125
+  },
+  {
+    "route": "left",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.80592069897924,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "left",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.1525291036163061,
+    "rare_mass": 0.0,
+    "composition_rmse": 1.7292407751083374
+  },
+  {
+    "route": "left",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.7557533964632628,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "left",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.7527301376589547,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "left",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.8544477551696834,
+    "rare_mass": 0.026123046875
+  },
+  {
+    "route": "left",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.2458875756576504,
+    "rare_mass": 0.000244140625,
+    "composition_rmse": 2.0375168323516846
+  },
+  {
+    "route": "left",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.1955554411488494,
+    "rare_mass": 0.00146484375
+  },
+  {
+    "route": "left",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.2735275435478013,
+    "rare_mass": 0.001220703125
+  },
+  {
+    "route": "left",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.9509472958868215,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "left",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.8787116749690664,
+    "rare_mass": 0.000732421875,
+    "composition_rmse": 1.75795316696167
+  },
+  {
+    "route": "left",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.7029246566436796,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "left",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.7348565013649397,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "left",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.7324532237471781,
+    "rare_mass": 0.022705078125
+  },
+  {
+    "route": "left",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.141835945666184,
+    "rare_mass": 0.000244140625,
+    "composition_rmse": 1.623755931854248
+  },
+  {
+    "route": "left",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.1232768183052095,
+    "rare_mass": 0.001953125
+  },
+  {
+    "route": "left",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.1543817277581137,
+    "rare_mass": 0.00244140625
+  },
+  {
+    "route": "up",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.8751679383729682,
+    "rare_mass": 0.0419921875
+  },
+  {
+    "route": "up",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.1244533542475184,
+    "rare_mass": 0.01708984375,
+    "composition_rmse": 1.788427710533142
+  },
+  {
+    "route": "up",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.7426665063779675,
+    "rare_mass": 0.002197265625
+  },
+  {
+    "route": "up",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.7788500222717157,
+    "rare_mass": 0.0009765625
+  },
+  {
+    "route": "up",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.560075462400055,
+    "rare_mass": 0.00537109375
+  },
+  {
+    "route": "up",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.111893510108473,
+    "rare_mass": 0.0302734375,
+    "composition_rmse": 0.9538188576698303
+  },
+  {
+    "route": "up",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.3165645080647206,
+    "rare_mass": 0.011962890625
+  },
+  {
+    "route": "up",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.2612092489990243,
+    "rare_mass": 0.008544921875
+  },
+  {
+    "route": "up",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.8700707586169356,
+    "rare_mass": 0.006591796875
+  },
+  {
+    "route": "up",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.4915717818557293,
+    "rare_mass": 0.036865234375,
+    "composition_rmse": 1.9534859657287598
+  },
+  {
+    "route": "up",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.9144442209156719,
+    "rare_mass": 0.001953125
+  },
+  {
+    "route": "up",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.9208202281241765,
+    "rare_mass": 0.0009765625
+  },
+  {
+    "route": "up",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.1329570824218695,
+    "rare_mass": 0.00146484375
+  },
+  {
+    "route": "up",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.1152970631684982,
+    "rare_mass": 0.052490234375,
+    "composition_rmse": 1.289950966835022
+  },
+  {
+    "route": "up",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.9373786245342485,
+    "rare_mass": 0.020751953125
+  },
+  {
+    "route": "up",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.9621584721492206,
+    "rare_mass": 0.018310546875
+  },
+  {
+    "route": "up",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.9530055834052202,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "up",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.4253977743615076,
+    "rare_mass": 0.0029296875,
+    "composition_rmse": 1.7620282173156738
+  },
+  {
+    "route": "up",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.9105799004251351,
+    "rare_mass": 0.000732421875
+  },
+  {
+    "route": "up",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.9292772333070245,
+    "rare_mass": 0.00048828125
+  },
+  {
+    "route": "up",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.2551812171216479,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "up",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.925889137860076,
+    "rare_mass": 0.0185546875,
+    "composition_rmse": 0.8640103936195374
+  },
+  {
+    "route": "up",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.0398032048601016,
+    "rare_mass": 0.01025390625
+  },
+  {
+    "route": "up",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.9654352824270014,
+    "rare_mass": 0.010986328125
+  },
+  {
+    "route": "up",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.8254055144220298,
+    "rare_mass": 0.04443359375
+  },
+  {
+    "route": "up",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.2568655553405526,
+    "rare_mass": 0.015380859375,
+    "composition_rmse": 1.6938083171844482
+  },
+  {
+    "route": "up",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.8650614763621497,
+    "rare_mass": 0.003173828125
+  },
+  {
+    "route": "up",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.823375873274597,
+    "rare_mass": 0.001953125
+  },
+  {
+    "route": "up",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.171125040785605,
+    "rare_mass": 0.003662109375
+  },
+  {
+    "route": "up",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.0410506673524984,
+    "rare_mass": 0.070556640625,
+    "composition_rmse": 1.0893726348876953
+  },
+  {
+    "route": "up",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.2853663302860177,
+    "rare_mass": 0.017333984375
+  },
+  {
+    "route": "up",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.2903077446295468,
+    "rare_mass": 0.018798828125
+  },
+  {
+    "route": "up",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.9932208563308256,
+    "rare_mass": 0.0048828125
+  },
+  {
+    "route": "up",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.0114977326248782,
+    "rare_mass": 0.00048828125,
+    "composition_rmse": 1.8503855466842651
+  },
+  {
+    "route": "up",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.8391897528099935,
+    "rare_mass": 0.000244140625
+  },
+  {
+    "route": "up",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.8323133245459762,
+    "rare_mass": 0.000244140625
+  },
+  {
+    "route": "up",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.2307233696913051,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "up",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.1078528751418573,
+    "rare_mass": 0.012451171875,
+    "composition_rmse": 0.7027935981750488
+  },
+  {
+    "route": "up",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.3336402269559748,
+    "rare_mass": 0.013427734375
+  },
+  {
+    "route": "up",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.2912776060305426,
+    "rare_mass": 0.017333984375
+  },
+  {
+    "route": "down",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.9323075847050235,
+    "rare_mass": 0.006591796875
+  },
+  {
+    "route": "down",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.8041546975191805,
+    "rare_mass": 0.001953125,
+    "composition_rmse": 1.9806833267211914
+  },
+  {
+    "route": "down",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.7801246521453604,
+    "rare_mass": 0.000732421875
+  },
+  {
+    "route": "down",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.7847421037027018,
+    "rare_mass": 0.00048828125
+  },
+  {
+    "route": "down",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.5332497775505425,
+    "rare_mass": 0.03466796875
+  },
+  {
+    "route": "down",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.978527529660398,
+    "rare_mass": 0.0029296875,
+    "composition_rmse": 1.1826574802398682
+  },
+  {
+    "route": "down",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.3483977988541322,
+    "rare_mass": 0.01025390625
+  },
+  {
+    "route": "down",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.2998829944839243,
+    "rare_mass": 0.007568359375
+  },
+  {
+    "route": "down",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.8609623653449934,
+    "rare_mass": 0.000732421875
+  },
+  {
+    "route": "down",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.2852264868161145,
+    "rare_mass": 0.0,
+    "composition_rmse": 1.4469269514083862
+  },
+  {
+    "route": "down",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.003469745332183,
+    "rare_mass": 0.000244140625
+  },
+  {
+    "route": "down",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.1314721320396475,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "down",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.3848278898397908,
+    "rare_mass": 0.031005859375
+  },
+  {
+    "route": "down",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.9575604956958946,
+    "rare_mass": 0.00146484375,
+    "composition_rmse": 1.152383804321289
+  },
+  {
+    "route": "down",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.1641517681433589,
+    "rare_mass": 0.00439453125
+  },
+  {
+    "route": "down",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.247505446337364,
+    "rare_mass": 0.001953125
+  },
+  {
+    "route": "down",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.2795473446668508,
+    "rare_mass": 0.006591796875
+  },
+  {
+    "route": "down",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.005655592849042,
+    "rare_mass": 0.00048828125,
+    "composition_rmse": 1.1364911794662476
+  },
+  {
+    "route": "down",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.8669668088084884,
+    "rare_mass": 0.000244140625
+  },
+  {
+    "route": "down",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.0288207813790065,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "down",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.0000172991264713,
+    "rare_mass": 0.010986328125
+  },
+  {
+    "route": "down",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.8611648271951079,
+    "rare_mass": 0.002197265625,
+    "composition_rmse": 0.7906458377838135
+  },
+  {
+    "route": "down",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.1189053191858451,
+    "rare_mass": 0.00634765625
+  },
+  {
+    "route": "down",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.1791040362681522,
+    "rare_mass": 0.006591796875
+  },
+  {
+    "route": "down",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.068104099927693,
+    "rare_mass": 0.00048828125
+  },
+  {
+    "route": "down",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.048569227201416,
+    "rare_mass": 0.0,
+    "composition_rmse": 1.9799840450286865
+  },
+  {
+    "route": "down",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.8509375285526883,
+    "rare_mass": 0.000244140625
+  },
+  {
+    "route": "down",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.9724805699585071,
+    "rare_mass": 0.000244140625
+  },
+  {
+    "route": "down",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.6466900668146198,
+    "rare_mass": 0.0419921875
+  },
+  {
+    "route": "down",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.0859372133781975,
+    "rare_mass": 0.00146484375,
+    "composition_rmse": 1.1514400243759155
+  },
+  {
+    "route": "down",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.4002385006176816,
+    "rare_mass": 0.01416015625
+  },
+  {
+    "route": "down",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.3527477773200258,
+    "rare_mass": 0.01220703125
+  },
+  {
+    "route": "down",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.736843438152945,
+    "rare_mass": 0.000244140625
+  },
+  {
+    "route": "down",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.1652081091885753,
+    "rare_mass": 0.0,
+    "composition_rmse": 1.5831823348999023
+  },
+  {
+    "route": "down",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.1475156574085665,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "down",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.1956095217822875,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "down",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.6762568231597375,
+    "rare_mass": 0.041259765625
+  },
+  {
+    "route": "down",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.0897447866048,
+    "rare_mass": 0.003662109375,
+    "composition_rmse": 1.1685532331466675
+  },
+  {
+    "route": "down",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.468372378179894,
+    "rare_mass": 0.006103515625
+  },
+  {
+    "route": "down",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.453623746056917,
+    "rare_mass": 0.004150390625
+  },
+  {
+    "route": "zigzag",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.485993688040804,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "zigzag",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.9295609974705958,
+    "rare_mass": 0.088134765625,
+    "composition_rmse": 4.155326843261719
+  },
+  {
+    "route": "zigzag",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 2.444315036063482,
+    "rare_mass": 0.080810546875
+  },
+  {
+    "route": "zigzag",
+    "seed": 0,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 2.212870295642442,
+    "rare_mass": 0.09326171875
+  },
+  {
+    "route": "zigzag",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.3949052159200885,
+    "rare_mass": 0.007080078125
+  },
+  {
+    "route": "zigzag",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.7503072227686356,
+    "rare_mass": 0.008544921875,
+    "composition_rmse": 2.6336565017700195
+  },
+  {
+    "route": "zigzag",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 2.358840838269591,
+    "rare_mass": 0.01171875
+  },
+  {
+    "route": "zigzag",
+    "seed": 0,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.6257678146049137,
+    "rare_mass": 0.0078125
+  },
+  {
+    "route": "zigzag",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.5411919771002043,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "zigzag",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.5231068942669048,
+    "rare_mass": 0.06591796875,
+    "composition_rmse": 3.7669036388397217
+  },
+  {
+    "route": "zigzag",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 2.7513497907615823,
+    "rare_mass": 0.071044921875
+  },
+  {
+    "route": "zigzag",
+    "seed": 1,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 2.4656032752623775,
+    "rare_mass": 0.0654296875
+  },
+  {
+    "route": "zigzag",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 3.3799940965773043,
+    "rare_mass": 0.00927734375
+  },
+  {
+    "route": "zigzag",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 2.2927473995174457,
+    "rare_mass": 0.026123046875,
+    "composition_rmse": 2.8974554538726807
+  },
+  {
+    "route": "zigzag",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 2.2086491795218692,
+    "rare_mass": 0.021728515625
+  },
+  {
+    "route": "zigzag",
+    "seed": 1,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.5681105957027954,
+    "rare_mass": 0.015625
+  },
+  {
+    "route": "zigzag",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.9764147340957514,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "zigzag",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.765359536823059,
+    "rare_mass": 0.02587890625,
+    "composition_rmse": 3.1391777992248535
+  },
+  {
+    "route": "zigzag",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.6126480813275965,
+    "rare_mass": 0.02978515625
+  },
+  {
+    "route": "zigzag",
+    "seed": 2,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.544630346645939,
+    "rare_mass": 0.028564453125
+  },
+  {
+    "route": "zigzag",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.8670967661450757,
+    "rare_mass": 0.107666015625
+  },
+  {
+    "route": "zigzag",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.2932810728022595,
+    "rare_mass": 0.001953125,
+    "composition_rmse": 1.871019959449768
+  },
+  {
+    "route": "zigzag",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.483175020356303,
+    "rare_mass": 0.04345703125
+  },
+  {
+    "route": "zigzag",
+    "seed": 2,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.0272940518414886,
+    "rare_mass": 0.010498046875
+  },
+  {
+    "route": "zigzag",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.76628931995932,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "zigzag",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 2.052839441878899,
+    "rare_mass": 0.068359375,
+    "composition_rmse": 4.565825939178467
+  },
+  {
+    "route": "zigzag",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 2.788306895988085,
+    "rare_mass": 0.117431640625
+  },
+  {
+    "route": "zigzag",
+    "seed": 3,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 2.4629049222600954,
+    "rare_mass": 0.091796875
+  },
+  {
+    "route": "zigzag",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.377827245010028,
+    "rare_mass": 0.03369140625
+  },
+  {
+    "route": "zigzag",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.9870442215788862,
+    "rare_mass": 0.097900390625,
+    "composition_rmse": 2.507880449295044
+  },
+  {
+    "route": "zigzag",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 2.2942093613691994,
+    "rare_mass": 0.012451171875
+  },
+  {
+    "route": "zigzag",
+    "seed": 3,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.5623998996560196,
+    "rare_mass": 0.012939453125
+  },
+  {
+    "route": "zigzag",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.514308534552458,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "zigzag",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 2.1951288203652397,
+    "rare_mass": 0.14501953125,
+    "composition_rmse": 4.510244846343994
+  },
+  {
+    "route": "zigzag",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 2.788043442049619,
+    "rare_mass": 0.070068359375
+  },
+  {
+    "route": "zigzag",
+    "seed": 4,
+    "updates": 3000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 2.3814547451642674,
+    "rare_mass": 0.032958984375
+  },
+  {
+    "route": "zigzag",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.578554661176288,
+    "rare_mass": 0.047119140625
+  },
+  {
+    "route": "zigzag",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.6776720804976892,
+    "rare_mass": 0.12939453125,
+    "composition_rmse": 2.760150194168091
+  },
+  {
+    "route": "zigzag",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 2.4573377671900403,
+    "rare_mass": 0.010986328125
+  },
+  {
+    "route": "zigzag",
+    "seed": 4,
+    "updates": 10000,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.5688343504157471,
+    "rare_mass": 0.01513671875
+  }
+]

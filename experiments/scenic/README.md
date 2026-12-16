@@ -51,3 +51,27 @@ A rise in one-call error indicates sensitivity to the training route even
 when the true full jump is fixed. A rise confined to two calls suggests
 testing intermediate predictions. The shift changes input locations and
 velocity scales together, so this experiment cannot isolate curvature.
+
+## Trajectory ablation
+
+Run the paired MeanFlow comparison from this directory. Each training run saves
+two checkpoints. Use a new folder for each invocation.
+
+```sh
+python ablate.py runs/check --smoke
+python ablate.py runs/routes
+python plot_routes.py runs/routes
+```
+
+The full run uses five seeds, 4,096 shared evaluation points (seed 80001),
+and 3,000 and 10,000 updates. Compare four-jump RMSE minus one-jump RMSE
+within a seed. A change from negative to positive means one jump overtook
+four. This comparison reuses the exploratory evaluation sample.
+
+The original route has zero shift. Right, left, up and down apply the same
+1.5 sin²(πt) displacement along different unit vectors. The alternating
+route moves right and then left as t decreases from 1 to 0. Each excursion
+has half the amplitude and lasts half as long. All five added shifts travel
+three units and have the same peak and RMS speed. Individual particle paths
+can differ in length and speed. The alternating shift also changes peak
+displacement and acceleration, so it cannot isolate reversal frequency.
