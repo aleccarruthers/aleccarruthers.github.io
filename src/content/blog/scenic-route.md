@@ -34,7 +34,7 @@ The task is to turn a cloud of Gaussian noise into six clusters. In the panel on
 
 ## What did the detour cost?
 
-The model on the right almost entirely misses the two leftmost clusters. A subtler mistake would be to fill all six clusters but send individual points to the wrong ones. The plot below tracks 4,096 starting points and measures how far each prediction lands from its own reference endpoint.
+With one jump, the model on the right almost entirely misses the two leftmost clusters. A subtler mistake would be to fill all six clusters but send individual points to the wrong ones. For each of 4,096 starting points, the error is the distance from the prediction to its own reference endpoint. The plot shows the root mean square of those distances (RMSE).
 
 <figure class="scenic">
 <img width="1120" height="602" src="/images/scenic/errors.png" alt="Mean endpoint error for original versus detour at one jump is 0.65 versus 1.89. At two jumps it is 0.63 versus 1.14, at four 0.62 versus 0.99, and at eight 0.61 versus 1.06.">
@@ -63,21 +63,42 @@ Perhaps 3,000 updates were enough to learn the original route but too few to lea
 <figcaption>Training updates run along the horizontal axis. Each thin line follows one seed. The orange lines move in opposite directions for one and four jumps.</figcaption>
 </figure>
 
-All five networks trained on the detour got better at making one jump and worse at making four. At 3,000 updates, four jumps gave the lowest average error. At 10,000, one jump did.
+All five networks trained on the rightward detour got better at making one jump and worse at making four. At 3,000 updates, four jumps gave the lowest average error. At 10,000, one jump did.
+
+## What happens if the cloud goes left?
+
+The simplest way to test whether the size and timing of the detour explain the reversal is to mirror it. Move the cloud just as far to the left, at exactly the same speed, and leave the six clusters where they are.
+
+At 3,000 updates the two routes looked much alike. Four jumps beat one by 0.89 units on the right and 0.86 on the left. By 10,000 updates, **one jump had overtaken four in all five runs on the right and none on the left.**
+
+Left and right gave opposite answers. What about up and down? The plot below subtracts the one-jump error from the four-jump error, so you can see when the two trade places.
+
+<figure class="scenic">
+<a href="/images/scenic/routes.png"><img width="1440" height="992" src="/images/scenic/routes.png" alt="Four-jump error minus one-jump error at 3,000 and 10,000 updates. Only the rightward shift crosses zero on average. The left, up and down shifts narrow the gap. The alternating shift widens it. Open the full-size plot."></a>
+<figcaption>Follow each gray line from 3,000 to 10,000 updates. A crossing from below the dashed line to above it means one jump overtook four for that seed. Green shows the mean across five seeds.</figcaption>
+</figure>
+
+On both vertical routes, every network improved at one jump and lost accuracy at four. Yet four jumps had enough of a head start to stay ahead in seven of the ten runs. One jump overtook four twice going up and once going down.
+
+## Two short detours
+
+Would a smaller excursion be easier to learn? The last route splits the detour in two. The cloud swings half as far to the right, rejoins the original path halfway through, then swings left and back. The added motion still covers three units and reaches the same top speed, though its peak acceleration doubles.
+
+The small gap in the last panel is deceptive. Both predictions missed by a wide margin. After 10,000 updates, the one-jump error was 2.52, more than twice the 1.18 on the rightward route. Even with four jumps the error was 2.16.
 
 <details class="scenic">
 <summary>Experiment details</summary>
-<p>The original training paths linearly interpolate between independent draws of Gaussian noise and samples from a mixture of six Gaussians. The detour adds 1.5 sin²(πt) to the horizontal position and the derivative of that shift to the horizontal velocity.</p>
-<p>Each of five seeds produced a pair of networks with identical initial weights, noise, data and sampled times. Each network had three hidden layers of 64 units and trained with Adam at a learning rate of 0.001 in batches of 256.</p>
-<p>A fourth-order Runge–Kutta solver followed the known velocity field for 128 steps. The two routes’ reference endpoints agreed to within 0.000001 in root mean squared distance. Each plotted mean averages the endpoint RMSE of five runs.</p>
+<p>The baseline linearly interpolates between independent draws of Gaussian noise and samples from a mixture of six Gaussians. The four single detours add 1.5 sin²(πt) along the chosen direction and add the derivative of that shift to the training velocity. The alternating route fits two opposite swings into the same interval, each with half the amplitude and duration. That also changes acceleration, so this comparison can’t isolate the effect of changing direction.</p>
+<p>Six routes and five seeds gave 30 MeanFlow networks. Within each seed, all six started with identical weights and saw the same noise, data and sampled times. Each had three hidden layers of 64 units and trained with Adam at a learning rate of 0.001 in batches of 256. The comparison uses checkpoints at 3,000 and 10,000 updates and the same 4,096 evaluation points throughout.</p>
+<p>A fourth-order Runge–Kutta solver followed the known velocity field for 128 steps. Each route’s reference endpoints agreed with the baseline to within 0.000003 in root mean squared distance. The six-route experiment reproduced all 80 earlier MeanFlow error measurements for the original and rightward routes.</p>
 </details>
 
-## Where might the four jumps go wrong?
+## Where do the short jumps go wrong?
 
 Suppose the first jump leaves you a block from the café, on a street you barely know. You might know the route from the café to the lab perfectly and still get lost.
 
-Something similar could be happening here. Each jump starts wherever the previous one landed. A small miss could send the network into a region it rarely saw during training. One way to check would be to start each jump at its correct position. If the longer-trained model still misses the next waypoint by more, then at least part of the trouble lies in the short jumps themselves.
+Each jump starts wherever the previous one landed. A small miss could send the network into a region it rarely saw during training. One way to check would be to start each jump at its correct position. If the longer-trained model still misses the next waypoint by more, then some of the trouble lies in the short jumps themselves.
 
-All five pairs of networks saw the **same rightward detour**. It changed both position and speed, so the experiment can’t isolate the effect of curvature. The simplest route to try next is a mirror image. Swing the cloud just as far to the left, on the same schedule, and leave the six clusters where they are. Would one jump still overtake four?
+That still leaves the puzzle of left and right. Look back at the first plot. The clusters have different weights. The one in the upper right gets just 4% of the samples on average. Its counterpart in the upper left gets 22%. Flipping the detour leaves that asymmetry in place. The next experiment could flip the clusters instead. Would the advantage of one jump follow them across the page?
 
-[Code](https://github.com/aleccarruthers/aleccarruthers.github.io/tree/main/experiments/scenic) · [Original results](/images/scenic/metrics.json) · [Both training budgets](/images/scenic/followup.json)
+[Code](https://github.com/aleccarruthers/aleccarruthers.github.io/tree/main/experiments/scenic) · [Six-route results](https://github.com/aleccarruthers/aleccarruthers.github.io/blob/main/experiments/scenic/trajectory-results/metrics.json) · [Original results](/images/scenic/metrics.json) · [Errors by axis](/images/scenic/followup.json)
