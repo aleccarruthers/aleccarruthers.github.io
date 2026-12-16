@@ -146,3 +146,32 @@ dd { margin: 0; }
   .skills { grid-template-columns: 1fr 1fr; column-gap: var(--space-7); }
   .post-entry { grid-template-columns: var(--date-width) minmax(0, 1fr); gap: var(--space-5); }
 }
+
+.scenic { margin: 0 0 var(--space-5); font: var(--text-sm)/var(--leading) var(--sans); }
+.scenic fieldset { min-width: 0; border: 0; margin: 0; padding: 0; }
+.scenic legend { margin-bottom: var(--space-2); padding: 0; }
+.scenic label {
+  display: inline-grid;
+  place-items: center;
+  position: relative;
+  min-width: var(--tap-size);
+  min-height: var(--tap-size);
+  padding-inline: var(--space-3);
+  border: var(--line) solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+.scenic input { position: absolute; opacity: 0; }
+.scenic label:has(:checked) { background: var(--accent); color: var(--bg); }
+.scenic label:has(:focus-visible) { outline: var(--focus-width) solid var(--accent); outline-offset: var(--focus-offset); }
+.scenic img { margin-block: var(--space-4); border-radius: var(--radius); }
+.scenic fieldset img { display: none; }
+.scenic fieldset:has([value="0"]:checked) img[src$="steps-0.png"],
+.scenic fieldset:has([value="1"]:checked) img[src$="steps-1.png"],
+.scenic fieldset:has([value="2"]:checked) img[src$="steps-2.png"],
+.scenic fieldset:has([value="4"]:checked) img[src$="steps-4.png"],
+.scenic fieldset:has([value="8"]:checked) img[src$="steps-8.png"] { display: block; }
+.scenic figcaption { color: var(--muted); }
+details.scenic { margin-top: var(--space-5); }
+.scenic summary { cursor: pointer; color: var(--accent); }
+.scenic summary + p { margin-top: var(--space-2); }

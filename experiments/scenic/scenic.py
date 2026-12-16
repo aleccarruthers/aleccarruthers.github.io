@@ -35,8 +35,10 @@ def field(x, t, amplitude):
     return speed + (logits.softmax(-1)[..., None] * velocity).sum(1)
 
 
-def reference(z, steps, amplitude=0.):
+def reference(z, steps, amplitude=0., history=None):
     x = z.double()
+    if history is not None:
+        history.append(x)
     h = -1/steps
     for i in range(steps):
         t = x.new_tensor(1-i/steps)
@@ -45,6 +47,8 @@ def reference(z, steps, amplitude=0.):
         k3 = field(x+h*k2/2, t+h/2, amplitude)
         k4 = field(x+h*k3, t+h, amplitude)
         x = x + h*(k1+2*k2+2*k3+k4)/6
+        if history is not None:
+            history.append(x)
     return x
 
 

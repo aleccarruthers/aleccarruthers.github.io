@@ -1,0 +1,1252 @@
+[
+  {
+    "route": "base",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "Euler",
+    "calls": 1,
+    "rmse": 1.876965808267089,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "base",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "Euler",
+    "calls": 2,
+    "rmse": 0.925121722915536,
+    "rare_mass": 0.00048828125
+  },
+  {
+    "route": "base",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "Euler",
+    "calls": 4,
+    "rmse": 0.6031257583350986,
+    "rare_mass": 0.01806640625
+  },
+  {
+    "route": "base",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "Euler",
+    "calls": 8,
+    "rmse": 0.3703811861350599,
+    "rare_mass": 0.031005859375
+  },
+  {
+    "route": "base",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "midpoint",
+    "calls": 2,
+    "rmse": 0.7505720007881546,
+    "rare_mass": 0.0048828125
+  },
+  {
+    "route": "base",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "midpoint",
+    "calls": 4,
+    "rmse": 0.4708833575389123,
+    "rare_mass": 0.025390625
+  },
+  {
+    "route": "base",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "midpoint",
+    "calls": 8,
+    "rmse": 0.11527942311790168,
+    "rare_mass": 0.0400390625
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9253653330961242,
+    "method": "Euler",
+    "calls": 1,
+    "rmse": 1.6988339823393392,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9253653330961242,
+    "method": "Euler",
+    "calls": 2,
+    "rmse": 0.950627625197294,
+    "rare_mass": 0.00244140625
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9253653330961242,
+    "method": "Euler",
+    "calls": 4,
+    "rmse": 0.5672655252814885,
+    "rare_mass": 0.01171875
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9253653330961242,
+    "method": "Euler",
+    "calls": 8,
+    "rmse": 0.3829482240928288,
+    "rare_mass": 0.01904296875
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9253653330961242,
+    "method": "midpoint",
+    "calls": 2,
+    "rmse": 0.7881327393511236,
+    "rare_mass": 0.003662109375
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9253653330961242,
+    "method": "midpoint",
+    "calls": 4,
+    "rmse": 0.38329311274212435,
+    "rare_mass": 0.015380859375
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9253653330961242,
+    "method": "midpoint",
+    "calls": 8,
+    "rmse": 0.2882018192109803,
+    "rare_mass": 0.028564453125
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.8962817499414086,
+    "method": "Euler",
+    "calls": 1,
+    "rmse": 1.9047307754559435,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.8962817499414086,
+    "method": "Euler",
+    "calls": 2,
+    "rmse": 1.1608208675378875,
+    "rare_mass": 0.000244140625
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.8962817499414086,
+    "method": "Euler",
+    "calls": 4,
+    "rmse": 0.7592010071050025,
+    "rare_mass": 0.0087890625
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.8962817499414086,
+    "method": "Euler",
+    "calls": 8,
+    "rmse": 0.5713454983437278,
+    "rare_mass": 0.01806640625
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.8962817499414086,
+    "method": "midpoint",
+    "calls": 2,
+    "rmse": 0.9160909281321061,
+    "rare_mass": 0.002197265625
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.8962817499414086,
+    "method": "midpoint",
+    "calls": 4,
+    "rmse": 0.4310964932693395,
+    "rare_mass": 0.017822265625
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.8962817499414086,
+    "method": "midpoint",
+    "calls": 8,
+    "rmse": 0.4105288168542322,
+    "rare_mass": 0.02783203125
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9052846670383587,
+    "method": "Euler",
+    "calls": 1,
+    "rmse": 1.8015686960889254,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9052846670383587,
+    "method": "Euler",
+    "calls": 2,
+    "rmse": 0.9519273823531923,
+    "rare_mass": 0.00048828125
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9052846670383587,
+    "method": "Euler",
+    "calls": 4,
+    "rmse": 0.5866233722904881,
+    "rare_mass": 0.008056640625
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9052846670383587,
+    "method": "Euler",
+    "calls": 8,
+    "rmse": 0.39865094635867643,
+    "rare_mass": 0.0205078125
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9052846670383587,
+    "method": "midpoint",
+    "calls": 2,
+    "rmse": 0.7095292563392902,
+    "rare_mass": 0.00341796875
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9052846670383587,
+    "method": "midpoint",
+    "calls": 4,
+    "rmse": 0.40937162720056625,
+    "rare_mass": 0.024169921875
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9052846670383587,
+    "method": "midpoint",
+    "calls": 8,
+    "rmse": 0.2916324916032797,
+    "rare_mass": 0.03466796875
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.8952783750137314,
+    "method": "Euler",
+    "calls": 1,
+    "rmse": 1.6612653836544071,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.8952783750137314,
+    "method": "Euler",
+    "calls": 2,
+    "rmse": 0.909451434896854,
+    "rare_mass": 0.00244140625
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.8952783750137314,
+    "method": "Euler",
+    "calls": 4,
+    "rmse": 0.574782733667382,
+    "rare_mass": 0.01220703125
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.8952783750137314,
+    "method": "Euler",
+    "calls": 8,
+    "rmse": 0.39865327063972494,
+    "rare_mass": 0.019287109375
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.8952783750137314,
+    "method": "midpoint",
+    "calls": 2,
+    "rmse": 0.7471405140140778,
+    "rare_mass": 0.004150390625
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.8952783750137314,
+    "method": "midpoint",
+    "calls": 4,
+    "rmse": 0.40271462938701047,
+    "rare_mass": 0.016357421875
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.8952783750137314,
+    "method": "midpoint",
+    "calls": 8,
+    "rmse": 0.3017345518526208,
+    "rare_mass": 0.02587890625
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.8936689170077443,
+    "method": "Euler",
+    "calls": 1,
+    "rmse": 2.031510415879198,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.8936689170077443,
+    "method": "Euler",
+    "calls": 2,
+    "rmse": 1.1812495240434628,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.8936689170077443,
+    "method": "Euler",
+    "calls": 4,
+    "rmse": 0.7762979114703947,
+    "rare_mass": 0.00439453125
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.8936689170077443,
+    "method": "Euler",
+    "calls": 8,
+    "rmse": 0.5948491226861741,
+    "rare_mass": 0.012451171875
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.8936689170077443,
+    "method": "midpoint",
+    "calls": 2,
+    "rmse": 0.9021291901229829,
+    "rare_mass": 0.002685546875
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.8936689170077443,
+    "method": "midpoint",
+    "calls": 4,
+    "rmse": 0.49141872436969647,
+    "rare_mass": 0.013671875
+  },
+  {
+    "route": "base",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.8936689170077443,
+    "method": "midpoint",
+    "calls": 8,
+    "rmse": 0.4635162481747995,
+    "rare_mass": 0.017822265625
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 0,
+    "seconds": 2.215293083922006,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.6702550619283919,
+    "rare_mass": 0.00390625
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 0,
+    "seconds": 2.215293083922006,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.6766980573572032,
+    "rare_mass": 0.00341796875,
+    "composition_rmse": 0.4410925805568695
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 0,
+    "seconds": 2.215293083922006,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.669821275094347,
+    "rare_mass": 0.003173828125
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 0,
+    "seconds": 2.215293083922006,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.681038714221863,
+    "rare_mass": 0.002197265625
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 1,
+    "seconds": 2.117484249989502,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.6288324210217034,
+    "rare_mass": 0.00244140625
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 1,
+    "seconds": 2.117484249989502,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.6402031783255179,
+    "rare_mass": 0.003662109375,
+    "composition_rmse": 0.43492209911346436
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 1,
+    "seconds": 2.117484249989502,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.6483397923556059,
+    "rare_mass": 0.00341796875
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 1,
+    "seconds": 2.117484249989502,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.6510891537235267,
+    "rare_mass": 0.0029296875
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 2,
+    "seconds": 2.1328935829224065,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.6400292272484672,
+    "rare_mass": 0.01171875
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 2,
+    "seconds": 2.1328935829224065,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.5975409533503748,
+    "rare_mass": 0.011962890625,
+    "composition_rmse": 0.4431968331336975
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 2,
+    "seconds": 2.1328935829224065,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.5739190641741676,
+    "rare_mass": 0.011474609375
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 2,
+    "seconds": 2.1328935829224065,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.5545734204840296,
+    "rare_mass": 0.01025390625
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 3,
+    "seconds": 2.1668251249939203,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.6552496757817522,
+    "rare_mass": 0.009521484375
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 3,
+    "seconds": 2.1668251249939203,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.5872272612577466,
+    "rare_mass": 0.018798828125,
+    "composition_rmse": 0.45805761218070984
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 3,
+    "seconds": 2.1668251249939203,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.5700645641364287,
+    "rare_mass": 0.01806640625
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 3,
+    "seconds": 2.1668251249939203,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.5617538483629666,
+    "rare_mass": 0.017578125
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 4,
+    "seconds": 2.1137344589224085,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 0.6740821148254241,
+    "rare_mass": 0.000244140625
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 4,
+    "seconds": 2.1137344589224085,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.6457194554510935,
+    "rare_mass": 0.0,
+    "composition_rmse": 0.40687400102615356
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 4,
+    "seconds": 2.1137344589224085,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.6155215529694308,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "base",
+    "model": "MeanFlow",
+    "seed": 4,
+    "seconds": 2.1137344589224085,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.614215048269143,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "detour",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "Euler",
+    "calls": 1,
+    "rmse": 1.876965806569718,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "detour",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "Euler",
+    "calls": 2,
+    "rmse": 1.5399796936829009,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "detour",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "Euler",
+    "calls": 4,
+    "rmse": 0.7635382666582022,
+    "rare_mass": 0.029052734375
+  },
+  {
+    "route": "detour",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "Euler",
+    "calls": 8,
+    "rmse": 0.5207490263221812,
+    "rare_mass": 0.0439453125
+  },
+  {
+    "route": "detour",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "midpoint",
+    "calls": 2,
+    "rmse": 1.6298293037349474,
+    "rare_mass": 0.001953125
+  },
+  {
+    "route": "detour",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "midpoint",
+    "calls": 4,
+    "rmse": 1.5055832031331347,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "detour",
+    "model": "oracle",
+    "seed": null,
+    "seconds": 0.0,
+    "method": "midpoint",
+    "calls": 8,
+    "rmse": 0.7944498294805538,
+    "rare_mass": 0.06884765625
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9196087919408455,
+    "method": "Euler",
+    "calls": 1,
+    "rmse": 2.842032584408601,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9196087919408455,
+    "method": "Euler",
+    "calls": 2,
+    "rmse": 1.320735022875884,
+    "rare_mass": 0.0205078125
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9196087919408455,
+    "method": "Euler",
+    "calls": 4,
+    "rmse": 1.2261044856632615,
+    "rare_mass": 0.01806640625
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9196087919408455,
+    "method": "Euler",
+    "calls": 8,
+    "rmse": 0.8373608956140766,
+    "rare_mass": 0.013916015625
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9196087919408455,
+    "method": "midpoint",
+    "calls": 2,
+    "rmse": 0.784148960793365,
+    "rare_mass": 0.00927734375
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9196087919408455,
+    "method": "midpoint",
+    "calls": 4,
+    "rmse": 1.2824226359570647,
+    "rare_mass": 0.018310546875
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 0,
+    "seconds": 0.9196087919408455,
+    "method": "midpoint",
+    "calls": 8,
+    "rmse": 0.6116620701948589,
+    "rare_mass": 0.01025390625
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.9335683339741081,
+    "method": "Euler",
+    "calls": 1,
+    "rmse": 2.2422355194598027,
+    "rare_mass": 0.000244140625
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.9335683339741081,
+    "method": "Euler",
+    "calls": 2,
+    "rmse": 1.199857008024202,
+    "rare_mass": 0.009765625
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.9335683339741081,
+    "method": "Euler",
+    "calls": 4,
+    "rmse": 0.9982584631753666,
+    "rare_mass": 0.008544921875
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.9335683339741081,
+    "method": "Euler",
+    "calls": 8,
+    "rmse": 0.692848051009122,
+    "rare_mass": 0.0068359375
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.9335683339741081,
+    "method": "midpoint",
+    "calls": 2,
+    "rmse": 0.9519294137416839,
+    "rare_mass": 0.004638671875
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.9335683339741081,
+    "method": "midpoint",
+    "calls": 4,
+    "rmse": 1.2194517868192432,
+    "rare_mass": 0.015869140625
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 1,
+    "seconds": 0.9335683339741081,
+    "method": "midpoint",
+    "calls": 8,
+    "rmse": 0.52946342481524,
+    "rare_mass": 0.007080078125
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9050548750674352,
+    "method": "Euler",
+    "calls": 1,
+    "rmse": 2.165826818220626,
+    "rare_mass": 0.0
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9050548750674352,
+    "method": "Euler",
+    "calls": 2,
+    "rmse": 1.0632532299613942,
+    "rare_mass": 0.0107421875
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9050548750674352,
+    "method": "Euler",
+    "calls": 4,
+    "rmse": 0.7895541855235694,
+    "rare_mass": 0.009521484375
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9050548750674352,
+    "method": "Euler",
+    "calls": 8,
+    "rmse": 0.5202432992581039,
+    "rare_mass": 0.0068359375
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9050548750674352,
+    "method": "midpoint",
+    "calls": 2,
+    "rmse": 1.1528966833828578,
+    "rare_mass": 0.0068359375
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9050548750674352,
+    "method": "midpoint",
+    "calls": 4,
+    "rmse": 1.088256546586284,
+    "rare_mass": 0.004150390625
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 2,
+    "seconds": 0.9050548750674352,
+    "method": "midpoint",
+    "calls": 8,
+    "rmse": 0.47443384349160894,
+    "rare_mass": 0.004150390625
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.9063641249667853,
+    "method": "Euler",
+    "calls": 1,
+    "rmse": 2.1383307841997024,
+    "rare_mass": 0.00048828125
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.9063641249667853,
+    "method": "Euler",
+    "calls": 2,
+    "rmse": 1.0221371264935426,
+    "rare_mass": 0.007568359375
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.9063641249667853,
+    "method": "Euler",
+    "calls": 4,
+    "rmse": 0.759134328272373,
+    "rare_mass": 0.00830078125
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.9063641249667853,
+    "method": "Euler",
+    "calls": 8,
+    "rmse": 0.4876649347761091,
+    "rare_mass": 0.006591796875
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.9063641249667853,
+    "method": "midpoint",
+    "calls": 2,
+    "rmse": 1.0981244164937758,
+    "rare_mass": 0.005126953125
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.9063641249667853,
+    "method": "midpoint",
+    "calls": 4,
+    "rmse": 1.0467101975869102,
+    "rare_mass": 0.01708984375
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 3,
+    "seconds": 0.9063641249667853,
+    "method": "midpoint",
+    "calls": 8,
+    "rmse": 0.4961877580329277,
+    "rare_mass": 0.00341796875
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.909428209066391,
+    "method": "Euler",
+    "calls": 1,
+    "rmse": 1.9752747232261256,
+    "rare_mass": 0.00390625
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.909428209066391,
+    "method": "Euler",
+    "calls": 2,
+    "rmse": 1.2765198648098137,
+    "rare_mass": 0.00634765625
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.909428209066391,
+    "method": "Euler",
+    "calls": 4,
+    "rmse": 0.8351969000152841,
+    "rare_mass": 0.0078125
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.909428209066391,
+    "method": "Euler",
+    "calls": 8,
+    "rmse": 0.6070802952726071,
+    "rare_mass": 0.00341796875
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.909428209066391,
+    "method": "midpoint",
+    "calls": 2,
+    "rmse": 1.2547614357447205,
+    "rare_mass": 0.00634765625
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.909428209066391,
+    "method": "midpoint",
+    "calls": 4,
+    "rmse": 1.1208281188748086,
+    "rare_mass": 0.010498046875
+  },
+  {
+    "route": "detour",
+    "model": "FM",
+    "seed": 4,
+    "seconds": 0.909428209066391,
+    "method": "midpoint",
+    "calls": 8,
+    "rmse": 0.5308246971004176,
+    "rare_mass": 0.00244140625
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 0,
+    "seconds": 2.1566146248951554,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.7471299986729083,
+    "rare_mass": 0.02490234375
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 0,
+    "seconds": 2.1566146248951554,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 0.9955974480299822,
+    "rare_mass": 0.0322265625,
+    "composition_rmse": 1.4044663906097412
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 0,
+    "seconds": 2.1566146248951554,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.9280118302705497,
+    "rare_mass": 0.002197265625
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 0,
+    "seconds": 2.1566146248951554,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.9470202577778576,
+    "rare_mass": 0.001220703125
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 1,
+    "seconds": 2.0831223339773715,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.0429556297503866,
+    "rare_mass": 0.019775390625
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 1,
+    "seconds": 2.0831223339773715,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.156499264022629,
+    "rare_mass": 0.01025390625,
+    "composition_rmse": 1.8139570951461792
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 1,
+    "seconds": 2.0831223339773715,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.9341367334384857,
+    "rare_mass": 0.021484375
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 1,
+    "seconds": 2.0831223339773715,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 0.9741387588300433,
+    "rare_mass": 0.009765625
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 2,
+    "seconds": 2.1390132500091568,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.6228502164919214,
+    "rare_mass": 0.001953125
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 2,
+    "seconds": 2.1390132500091568,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.1387848936505351,
+    "rare_mass": 0.031494140625,
+    "composition_rmse": 1.4409618377685547
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 2,
+    "seconds": 2.1390132500091568,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.067513588404874,
+    "rare_mass": 0.00341796875
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 2,
+    "seconds": 2.1390132500091568,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.1536848784305813,
+    "rare_mass": 0.00146484375
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 3,
+    "seconds": 2.133135207928717,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 2.20778913218484,
+    "rare_mass": 0.033935546875
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 3,
+    "seconds": 2.133135207928717,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.2341846306249755,
+    "rare_mass": 0.026123046875,
+    "composition_rmse": 1.760076880455017
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 3,
+    "seconds": 2.133135207928717,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 1.0438148637178066,
+    "rare_mass": 0.0009765625
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 3,
+    "seconds": 2.133135207928717,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.1535773402807579,
+    "rare_mass": 0.000732421875
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 4,
+    "seconds": 2.1057187078986317,
+    "method": "MeanFlow",
+    "calls": 1,
+    "rmse": 1.8063659547440263,
+    "rare_mass": 0.01904296875
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 4,
+    "seconds": 2.1057187078986317,
+    "method": "MeanFlow",
+    "calls": 2,
+    "rmse": 1.1662378053350935,
+    "rare_mass": 0.029052734375,
+    "composition_rmse": 1.216449499130249
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 4,
+    "seconds": 2.1057187078986317,
+    "method": "MeanFlow",
+    "calls": 4,
+    "rmse": 0.9856610080346551,
+    "rare_mass": 0.001220703125
+  },
+  {
+    "route": "detour",
+    "model": "MeanFlow",
+    "seed": 4,
+    "seconds": 2.1057187078986317,
+    "method": "MeanFlow",
+    "calls": 8,
+    "rmse": 1.0817838012774277,
+    "rare_mass": 0.00048828125
+  }
+]
