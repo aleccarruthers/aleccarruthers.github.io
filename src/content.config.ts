@@ -17,6 +17,11 @@ const projects = defineCollection({
   }),
 });
 
+const externalRating = z.object({
+  rating: z.number().min(0).max(5),
+  url: z.url(),
+});
+
 const blog = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
   schema: z.object({
@@ -24,6 +29,17 @@ const blog = defineCollection({
     description: z.string(),
     draft: z.boolean().default(true),
     publishedAt: z.coerce.date().optional(),
+    books: z.array(z.object({
+      title: z.string(),
+      author: z.string(),
+      recommendation: z.string().optional(),
+      genre: z.string(),
+      rating: z.number().min(0).max(5),
+      dnf: z.boolean().default(false),
+      link: z.url(),
+      goodreads: externalRating,
+      audible: externalRating,
+    })).optional(),
   }).refine(post => post.draft || !!post.publishedAt, {
     message: 'Published posts require a publishedAt date.',
   }),

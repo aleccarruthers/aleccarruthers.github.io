@@ -1,0 +1,10 @@
+---
+import authorLinks from '../content/book-authors.json';
+
+interface Props { author: string }
+const { author } = Astro.props;
+const links: Record<string, string> = authorLinks;
+---
+{author.split(', ').map((name, index) => (
+  <>{index > 0 && ', '}{links[name] ? <a href={links[name]}>{name}</a> : name}</>
+))}
