@@ -176,6 +176,14 @@ details.scenic { margin-top: var(--space-5); }
 .scenic summary { cursor: pointer; color: var(--accent); }
 .scenic summary + p { margin-top: var(--space-2); }
 
+.book-picks { margin-bottom: var(--space-6); }
+.book-picks > div { display: grid; gap: var(--space-1); line-height: 1.4; }
+.book-picks > div + div { margin-top: var(--space-3); }
+.book-picks dt { font: var(--text-sm)/var(--leading) var(--sans); color: var(--muted); }
+.book-picks dd { margin: 0; }
+.book-picks span { display: inline-block; }
+.book-picks span a, .reading-list span a { color: inherit; text-decoration-color: var(--border); }
+.book-picks span a:hover, .reading-list span a:hover { color: var(--accent); text-decoration-color: currentColor; }
 .reading-list {
   margin-top: var(--space-6);
   font: var(--text-sm)/var(--leading) var(--sans);
@@ -221,7 +229,6 @@ details.scenic { margin-top: var(--space-5); }
 .reading-list strong a { color: var(--text); text-decoration-color: var(--border); }
 .reading-list strong a:hover { color: var(--accent); text-decoration-color: currentColor; }
 .reading-list b { color: var(--accent); }
-.reading-list tr:target { background: var(--surface); }
 @media (max-width: 39.99rem) {
   .prose .reading-list table, .reading-list tbody { display: block; }
   .reading-list thead { position: absolute; clip-path: inset(50%); }
@@ -244,5 +251,7 @@ details.scenic { margin-top: var(--space-5); }
   .reading-list b { display: inline-block; padding-block: var(--space-1); }
 }
 @media (min-width: 40rem) {
+  .book-picks { display: grid; grid-template-columns: max-content 1fr; }
+  .book-picks > div { grid-column: 1 / -1; grid-template-columns: subgrid; gap: var(--space-4); align-items: baseline; }
   .reading-list form:not([hidden]) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }

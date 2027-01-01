@@ -54,6 +54,7 @@ books:
     goodreads: { rating: 4.47, url: "https://www.goodreads.com/book/show/11063502-a-thousand-splendid-suns" }
     audible: { rating: 4.6, url: "https://www.audible.com/pd/A-Thousand-Splendid-Suns-Audiobook/B002V0RK78" }
   - title: "Small Things Like These"
+    recommendation: My pick for everyone
     author: "Claire Keegan"
     genre: Historical fiction
     rating: 5
@@ -61,6 +62,7 @@ books:
     goodreads: { rating: 4.05, url: "https://goodreads.com/book/show/56943582.Small_Things_Like_These" }
     audible: { rating: 4.5, url: "https://www.audible.com/pd/Small-Things-Like-These-Audiobook/B09N458MX1" }
   - title: "The Count of Monte Cristo"
+    recommendation: For the adventurous
     author: "Alexandre Dumas"
     genre: Adventure
     rating: 5
@@ -75,6 +77,7 @@ books:
     goodreads: { rating: 4.40, url: "https://www.goodreads.com/book/show/236717594-the-correspondent" }
     audible: { rating: 4.8, url: "https://www.audible.com/pd/The-Correspondent-Audiobook/B0DG3SGZYN" }
   - title: "Pet Sematary"
+    recommendation: For something dark
     author: "Stephen King"
     genre: Horror
     rating: 5
@@ -173,6 +176,7 @@ books:
     goodreads: { rating: 4.22, url: "https://www.goodreads.com/book/show/60221838-circe" }
     audible: { rating: 4.7, url: "https://www.audible.com/pd/Circe-Audiobook/B0794BXZBF" }
   - title: "Bad Blood"
+    recommendation: This actually happened
     author: "John Carreyrou"
     genre: True crime
     rating: 4.5
@@ -416,11 +420,6 @@ books:
     goodreads: { rating: 3.97, url: "https://www.goodreads.com/book/show/228142988-i-medusa" }
     audible: { rating: 4.7, url: "https://www.audible.com/pd/I-Medusa-Audiobook/B0DZKNVZ47" }
 ---
-
-- **My pick for everyone** — [*Small Things Like These*](#small-things-like-these) by Claire Keegan
-- **For the adventurous** — [*The Count of Monte Cristo*](#the-count-of-monte-cristo) by Alexandre Dumas
-- **For something dark** — [*Pet Sematary*](#pet-sematary) by Stephen King
-- **This actually happened** — [*Bad Blood*](#bad-blood) by John Carreyrou
 
 All ratings are out of 5. **DNF** means I didn’t finish the book.
 

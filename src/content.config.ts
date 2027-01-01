@@ -32,6 +32,7 @@ const blog = defineCollection({
     books: z.array(z.object({
       title: z.string(),
       author: z.string(),
+      recommendation: z.string().optional(),
       genre: z.string(),
       rating: z.number().min(0).max(5),
       dnf: z.boolean().default(false),

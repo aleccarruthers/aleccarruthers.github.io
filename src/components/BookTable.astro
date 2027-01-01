@@ -1,12 +1,28 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import BookAuthors from './BookAuthors.astro';
 
 interface Props { books: NonNullable<CollectionEntry<'blog'>['data']['books']> }
 const { books } = Astro.props;
+const picks = books.filter(book => book.recommendation);
 const genres = [...new Set(books.map(book => book.genre))].sort();
 const ratings = [...new Set(books.map(book => book.rating))].sort((a, b) => b - a);
 const ranked = books.toSorted((a, b) => Number(a.dnf) - Number(b.dnf) || b.rating - a.rating);
 ---
+{picks.length > 0 && (
+  <dl class="book-picks">
+    {picks.map(book => (
+      <div>
+        <dt>{book.recommendation}</dt>
+        <dd>
+          <em><a href={book.link}>{book.title}</a></em>{' '}
+          <span>by <BookAuthors author={book.author} /></span>
+        </dd>
+      </div>
+    ))}
+  </dl>
+)}
+<slot />
 <section class="reading-list" aria-label="Book ratings">
   <form id="book-filters" hidden>
     <label>Title or author
@@ -57,10 +73,10 @@ const ranked = books.toSorted((a, b) => Number(a.dnf) - Number(b.dnf) || b.ratin
     </thead>
     <tbody>
       {ranked.map(book => (
-        <tr id={book.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')} data-status={book.dnf ? 'DNF' : 'Finished'}>
+        <tr data-status={book.dnf ? 'DNF' : 'Finished'}>
           <th scope="row">
             <strong><a href={book.link}>{book.title}</a></strong>
-            <span>{book.author}</span>
+            <span><BookAuthors author={book.author} /></span>
           </th>
           <td>{book.genre}</td>
           <td data-label="My rating"><b>{book.rating}</b>{book.dnf && <span>DNF</span>}</td>
@@ -114,15 +130,6 @@ const ranked = books.toSorted((a, b) => Number(a.dnf) - Number(b.dnf) || b.ratin
         : 'No books match these filters.';
     }
 
-    // A recommendation may point to a book hidden by the current filters.
-    document.querySelectorAll<HTMLAnchorElement>('.prose a[href^="#"]').forEach(link => {
-      link.addEventListener('click', () => {
-        if (!document.getElementById(link.hash.slice(1))) {
-          filters.reset();
-          update();
-        }
-      });
-    });
     filters.addEventListener('input', update);
     filters.addEventListener('submit', event => event.preventDefault());
     filters.addEventListener('reset', () => requestAnimationFrame(update));

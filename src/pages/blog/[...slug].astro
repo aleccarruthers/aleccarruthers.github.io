@@ -11,6 +11,5 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 ---
 <BlogPostLayout {...post.data}>
-  <Content />
-  {post.data.books && <BookTable books={post.data.books} />}
+  {post.data.books ? <BookTable books={post.data.books}><Content /></BookTable> : <Content />}
 </BlogPostLayout>
