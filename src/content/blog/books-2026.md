@@ -417,8 +417,6 @@ books:
     audible: { rating: 4.7, url: "https://www.audible.com/pd/I-Medusa-Audiobook/B0DZKNVZ47" }
 ---
 
-I read *The Hobbit* and all three volumes of *The Lord of the Rings* this year. I gave three of the four books a 4.5 out of 5. *The Two Towers* came in half a point lower.
-
 All ratings are out of 5. **DNF** means I didn’t finish the book.
 
 The Goodreads and Audible scores are a snapshot from January 1, 2027. Each score links to its source. Audible’s overall score applies to the linked recording and can vary by narrator.
