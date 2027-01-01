@@ -1,6 +1,6 @@
 ---
 title: Books I read in 2026
-description: I finished 46 books in 2026 and gave 11 of them a perfect score. Here are my ratings, including the five books I didn’t finish.
+description: I finished 53 books in 2026 and gave 11 of them a perfect score. Here are my ratings, including the five books I didn’t finish.
 draft: false
 publishedAt: 2027-01-01
 books:
@@ -50,6 +50,13 @@ books:
   - { title: "Entangled Life", author: "Merlin Sheldrake", genre: Science, rating: 3.5 }
   - { title: "1929", author: "Andrew Ross Sorkin", genre: History, rating: 3.5 }
   - { title: "One Day, Everyone Will Have Always Been Against This", author: "Omar El Akkad", genre: Essays, rating: 3 }
+  - { title: "The Anthropocene Reviewed", author: "John Green", genre: Essays, rating: 3 }
+  - { title: "Everything Is Tuberculosis", author: "John Green", genre: Science, rating: 3 }
+  - { title: "11/22/63", author: "Stephen King", genre: Science fiction, rating: 3 }
+  - { title: "Whistler", author: "Ann Patchett", genre: Literary fiction, rating: 3 }
+  - { title: "Between the World and Me", author: "Ta-Nehisi Coates", genre: Memoir, rating: 3 }
+  - { title: "The Dutch House", author: "Ann Patchett", genre: Literary fiction, rating: 3 }
+  - { title: "The Mayor of Casterbridge", author: "Thomas Hardy", genre: Literary fiction, rating: 2 }
   - { title: "Beloved", author: "Toni Morrison", genre: Literary fiction, rating: 4, dnf: true }
   - { title: "The Good Earth", author: "Pearl S. Buck", genre: Historical fiction, rating: 4, dnf: true }
   - { title: "World War Z", author: "Max Brooks", genre: Horror, rating: 3, dnf: true }
