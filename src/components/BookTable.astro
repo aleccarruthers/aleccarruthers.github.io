@@ -18,7 +18,7 @@ const ranked = books.toSorted((a, b) => Number(a.dnf) - Number(b.dnf) || b.ratin
         {genres.map(genre => <option>{genre}</option>)}
       </select>
     </label>
-    <label>Rating
+    <label>My rating
       <select name="rating">
         <option value="">All ratings</option>
         {ratings.map(rating => <option value={rating}>{rating} / 5</option>)}
@@ -34,8 +34,10 @@ const ranked = books.toSorted((a, b) => Number(a.dnf) - Number(b.dnf) || b.ratin
     <label>Sort by
       <select name="order">
         <option value="default">Finished first</option>
-        <option value="high">Highest rated</option>
-        <option value="low">Lowest rated</option>
+        <option value="high">My rating ↓</option>
+        <option value="low">My rating ↑</option>
+        <option value="goodreads">Goodreads ↓</option>
+        <option value="audible">Audible ↓</option>
         <option value="title">Title A–Z</option>
         <option value="author">Author A–Z</option>
       </select>
@@ -44,13 +46,30 @@ const ranked = books.toSorted((a, b) => Number(a.dnf) - Number(b.dnf) || b.ratin
   </form>
   <p class="meta" role="status" id="book-count">{books.length} books</p>
   <table aria-label="Books and ratings">
-    <thead><tr><th scope="col">Book</th><th scope="col">Genre</th><th scope="col">Rating / 5</th></tr></thead>
+    <thead>
+      <tr>
+        <th scope="col">Book</th>
+        <th scope="col">Genre</th>
+        <th scope="col">My rating</th>
+        <th scope="col">Goodreads</th>
+        <th scope="col">Audible</th>
+      </tr>
+    </thead>
     <tbody>
       {ranked.map(book => (
         <tr data-status={book.dnf ? 'DNF' : 'Finished'}>
-          <th scope="row"><strong>{book.title}</strong><span>{book.author}</span></th>
+          <th scope="row">
+            <strong><a href={book.link}>{book.title}</a></strong>
+            <span>{book.author}</span>
+          </th>
           <td>{book.genre}</td>
-          <td><b>{book.rating}</b>{book.dnf && <span>DNF</span>}</td>
+          <td data-label="My rating"><b>{book.rating}</b>{book.dnf && <span>DNF</span>}</td>
+          <td data-label="Goodreads">
+            <a href={book.goodreads.url} aria-label={`${book.title} on Goodreads, ${book.goodreads.rating} out of 5`}>{book.goodreads.rating.toFixed(2)}</a>
+          </td>
+          <td data-label="Audible">
+            <a href={book.audible.url} aria-label={`${book.title} on Audible, ${book.audible.rating} out of 5`}>{book.audible.rating.toFixed(1)}</a>
+          </td>
         </tr>
       ))}
     </tbody>
@@ -67,6 +86,8 @@ const ranked = books.toSorted((a, b) => Number(a.dnf) - Number(b.dnf) || b.ratin
       author: row.querySelector('span')!.textContent,
       genre: row.cells[1].textContent,
       rating: Number(row.cells[2].querySelector('b')!.textContent),
+      goodreads: Number(row.cells[3].textContent),
+      audible: Number(row.cells[4].textContent),
       status: row.dataset.status,
     }));
 
@@ -81,6 +102,9 @@ const ranked = books.toSorted((a, b) => Number(a.dnf) - Number(b.dnf) || b.ratin
       );
       if (order === 'high') matches.sort((a, b) => b.rating - a.rating);
       if (order === 'low') matches.sort((a, b) => a.rating - b.rating);
+      if (order === 'goodreads' || order === 'audible') {
+        matches.sort((a, b) => b[order] - a[order]);
+      }
       if (order === 'title' || order === 'author') {
         matches.sort((a, b) => a[order].localeCompare(b[order]));
       }
