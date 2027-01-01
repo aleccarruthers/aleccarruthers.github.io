@@ -221,6 +221,7 @@ details.scenic { margin-top: var(--space-5); }
 .reading-list strong a { color: var(--text); text-decoration-color: var(--border); }
 .reading-list strong a:hover { color: var(--accent); text-decoration-color: currentColor; }
 .reading-list b { color: var(--accent); }
+.reading-list tr:target { background: var(--surface); }
 @media (max-width: 39.99rem) {
   .prose .reading-list table, .reading-list tbody { display: block; }
   .reading-list thead { position: absolute; clip-path: inset(50%); }

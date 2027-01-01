@@ -417,6 +417,11 @@ books:
     audible: { rating: 4.7, url: "https://www.audible.com/pd/I-Medusa-Audiobook/B0DZKNVZ47" }
 ---
 
+- **My pick for everyone** — [*Small Things Like These*](#small-things-like-these) by Claire Keegan
+- **For the adventurous** — [*The Count of Monte Cristo*](#the-count-of-monte-cristo) by Alexandre Dumas
+- **For something dark** — [*Pet Sematary*](#pet-sematary) by Stephen King
+- **This actually happened** — [*Bad Blood*](#bad-blood) by John Carreyrou
+
 All ratings are out of 5. **DNF** means I didn’t finish the book.
 
 The Goodreads and Audible scores are a snapshot from January 1, 2027. Each score links to its source. Audible’s overall score applies to the linked recording and can vary by narrator.

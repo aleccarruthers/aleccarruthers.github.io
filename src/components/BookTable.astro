@@ -57,7 +57,7 @@ const ranked = books.toSorted((a, b) => Number(a.dnf) - Number(b.dnf) || b.ratin
     </thead>
     <tbody>
       {ranked.map(book => (
-        <tr data-status={book.dnf ? 'DNF' : 'Finished'}>
+        <tr id={book.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')} data-status={book.dnf ? 'DNF' : 'Finished'}>
           <th scope="row">
             <strong><a href={book.link}>{book.title}</a></strong>
             <span>{book.author}</span>
@@ -114,6 +114,15 @@ const ranked = books.toSorted((a, b) => Number(a.dnf) - Number(b.dnf) || b.ratin
         : 'No books match these filters.';
     }
 
+    // A recommendation may point to a book hidden by the current filters.
+    document.querySelectorAll<HTMLAnchorElement>('.prose a[href^="#"]').forEach(link => {
+      link.addEventListener('click', () => {
+        if (!document.getElementById(link.hash.slice(1))) {
+          filters.reset();
+          update();
+        }
+      });
+    });
     filters.addEventListener('input', update);
     filters.addEventListener('submit', event => event.preventDefault());
     filters.addEventListener('reset', () => requestAnimationFrame(update));
