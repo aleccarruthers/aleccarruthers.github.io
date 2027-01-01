@@ -175,3 +175,49 @@ dd { margin: 0; }
 details.scenic { margin-top: var(--space-5); }
 .scenic summary { cursor: pointer; color: var(--accent); }
 .scenic summary + p { margin-top: var(--space-2); }
+
+.reading-list {
+  margin-top: var(--space-6);
+  font: var(--text-sm)/var(--leading) var(--sans);
+}
+.reading-list form:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  align-items: end;
+  margin-bottom: var(--space-4);
+}
+.reading-list label { display: grid; gap: var(--space-1); }
+.reading-list :is(input, select, button) {
+  min-width: 0;
+  min-height: var(--tap-size);
+  padding-inline: var(--space-2);
+  font: inherit;
+  color: var(--text);
+  background: var(--bg);
+  border: var(--line) solid var(--muted);
+  border-radius: var(--radius);
+}
+.reading-list button { cursor: pointer; color: var(--accent); background: var(--surface); }
+.prose .reading-list table {
+  display: table;
+  width: 100%;
+  margin-top: var(--space-2);
+  text-align: left;
+  line-height: 1.4;
+  font-size: var(--text-sm);
+}
+.reading-list :is(th, td) {
+  padding: var(--space-3) var(--space-1);
+  border: 0;
+  border-bottom: var(--line) solid var(--border);
+  font-weight: 400;
+}
+.reading-list thead, .reading-list span { color: var(--muted); }
+.reading-list span { display: block; margin-top: var(--space-1); }
+.reading-list strong { font: bold var(--text-base)/var(--leading-tight) var(--serif); }
+.reading-list tr > :last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.reading-list b { color: var(--accent); }
+@media (min-width: 40rem) {
+  .reading-list form:not([hidden]) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

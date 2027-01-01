@@ -1,0 +1,99 @@
+---
+import type { CollectionEntry } from 'astro:content';
+
+interface Props { books: NonNullable<CollectionEntry<'blog'>['data']['books']> }
+const { books } = Astro.props;
+const genres = [...new Set(books.map(book => book.genre))].sort();
+const ratings = [...new Set(books.map(book => book.rating))].sort((a, b) => b - a);
+const ranked = books.toSorted((a, b) => Number(a.dnf) - Number(b.dnf) || b.rating - a.rating);
+---
+<section class="reading-list" aria-label="Book ratings">
+  <form id="book-filters" hidden>
+    <label>Title or author
+      <input type="search" name="query" placeholder="Search books" />
+    </label>
+    <label>Genre
+      <select name="genre">
+        <option value="">All genres</option>
+        {genres.map(genre => <option>{genre}</option>)}
+      </select>
+    </label>
+    <label>Rating
+      <select name="rating">
+        <option value="">All ratings</option>
+        {ratings.map(rating => <option value={rating}>{rating} / 5</option>)}
+      </select>
+    </label>
+    <label>Status
+      <select name="status">
+        <option value="">All books</option>
+        <option>Finished</option>
+        <option>DNF</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select name="order">
+        <option value="default">Finished first</option>
+        <option value="high">Highest rated</option>
+        <option value="low">Lowest rated</option>
+        <option value="title">Title A–Z</option>
+        <option value="author">Author A–Z</option>
+      </select>
+    </label>
+    <button type="reset">Reset</button>
+  </form>
+  <p class="meta" role="status" id="book-count">{books.length} books</p>
+  <table aria-label="Books and ratings">
+    <thead><tr><th scope="col">Book</th><th scope="col">Genre</th><th scope="col">Rating / 5</th></tr></thead>
+    <tbody>
+      {ranked.map(book => (
+        <tr data-status={book.dnf ? 'DNF' : 'Finished'}>
+          <th scope="row"><strong>{book.title}</strong><span>{book.author}</span></th>
+          <td>{book.genre}</td>
+          <td><b>{book.rating}</b>{book.dnf && <span>DNF</span>}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</section>
+<script>
+  const filters = document.querySelector<HTMLFormElement>('#book-filters');
+  if (filters) {
+    const body = document.querySelector('.reading-list tbody')!;
+    const count = document.querySelector('#book-count')!;
+    const books = Array.from(body.querySelectorAll('tr'), row => ({
+      row,
+      title: row.querySelector('strong')!.textContent,
+      author: row.querySelector('span')!.textContent,
+      genre: row.cells[1].textContent,
+      rating: Number(row.cells[2].querySelector('b')!.textContent),
+      status: row.dataset.status,
+    }));
+
+    function update() {
+      const { query, genre, rating, status, order } = Object.fromEntries(new FormData(filters!));
+      const search = String(query).trim().toLowerCase().replaceAll('’', "'");
+      const matches = books.filter(book =>
+        (!genre || book.genre === genre) &&
+        (!rating || book.rating === Number(rating)) &&
+        (!status || book.status === status) &&
+        (book.title + ' ' + book.author).toLowerCase().replaceAll('’', "'").includes(search)
+      );
+      if (order === 'high') matches.sort((a, b) => b.rating - a.rating);
+      if (order === 'low') matches.sort((a, b) => a.rating - b.rating);
+      if (order === 'title' || order === 'author') {
+        matches.sort((a, b) => a[order].localeCompare(b[order]));
+      }
+      body.replaceChildren(...matches.map(book => book.row));
+      count.textContent = matches.length
+        ? `${matches.length} of ${books.length} books`
+        : 'No books match these filters.';
+    }
+
+    filters.addEventListener('input', update);
+    filters.addEventListener('submit', event => event.preventDefault());
+    filters.addEventListener('reset', () => requestAnimationFrame(update));
+    filters.hidden = false;
+    update();
+  }
+</script>
